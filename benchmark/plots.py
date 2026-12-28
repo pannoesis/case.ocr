@@ -58,20 +58,25 @@ def bars(ax, names, values, colours, form="{:.1f}", room=1.22):
 def systems():
     """CER on the official test for each kind of text: every system, best on handwriting first."""
     S = [s for s in load("systems") if "without" not in s["name"]]
-    S.sort(key=lambda s: s["handwritten"]["cer_micro"])
+    S.sort(key=lambda s: ("other" in s["by"], s["handwritten"]["cer_micro"]))
     f, A = plt.subplots(
         1, 3, figsize=(12, 0.46 * len(S) + 1.1), sharey=True, gridspec_kw=dict(width_ratios=(1.5, 1, 1))
     )
     for ax, k, t in zip(A, ("handwritten", "typed", "synthetic"), ("Handwritten", "Typed", "Synthetic")):
         v = [s[k].get("cer_micro") for s in S]
-        names = [s["name"] + ("" if s["by"] == "us" else " *") for s in S]
-        bars(ax, names, [x or 0 for x in v], [OURS if s["ours"] else REST for s in S])
+        names = [s["name"] + ("" if s["by"] == "us" else " †" if "other" in s["by"] else " *") for s in S]
+        bars(
+            ax,
+            names,
+            [x or 0 for x in v],
+            [OURS if s["ours"] else "#dde2e6" if "other" in s["by"] else REST for s in S],
+        )
         for note, x in zip(ax.texts, v):
             if x is None:
                 note.set_text("not reported")
         ax.set_title(t)
     f.supxlabel(
-        "Letters read wrong (CER, %), official Fidel test. Shorter is better. The three scales differ.   * as reported by others",
+        "Letters read wrong (CER, %), official Fidel test. Shorter is better. The three scales differ.   * reported by others   † reported by others, on other test lines",
         color=SOFT,
         fontsize=10,
     )

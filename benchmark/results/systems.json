@@ -234,10 +234,10 @@
  {
   "name": "Surya, tuned by the dataset's authors",
   "ours": false,
-  "by": "its authors",
+  "by": "its authors, on other test lines",
   "parameters": "470 M",
   "source": "https://doi.org/10.1007/s10032-026-00593-7",
-  "note": "a",
+  "note": "",
   "handwritten": {
    "cer_micro": 11.0,
    "wer_micro": 33.0
@@ -261,7 +261,7 @@
   "by": "its authors",
   "parameters": "",
   "source": "https://github.com/robavelii/amharic-ocr",
-  "note": "b",
+  "note": "a",
   "handwritten": {
    "cer_micro": 12.78
   },
@@ -276,10 +276,10 @@
  {
   "name": "DocTR CRNN, dataset's authors",
   "ours": false,
-  "by": "its authors",
+  "by": "its authors, on other test lines",
   "parameters": "",
   "source": "https://doi.org/10.1007/s10032-026-00593-7",
-  "note": "a",
+  "note": "",
   "handwritten": {
    "cer_micro": 14.9,
    "wer_micro": 42.3

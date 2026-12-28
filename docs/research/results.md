@@ -15,13 +15,14 @@ All errors divided by all letters or words (*micro* average), as most authors re
 | CaseOCR without letter model | 1.4 M | 14.3 / 38.2 | 3.4 / 5.1 | 2.4 / 4.4 |
 | Indra as published | 1.4 M | 67.5 / 99.1 | 5.0 / 11.1 | 6.5 / 17.4 |
 | Tesseract 5.3.4 | – | 83.1 / 105.0 | 8.1 / 23.4 | 10.2 / 25.2 |
-| *As reported by others* | | | | |
-| [Surya, tuned by the dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) <sup>a</sup> | 470 M | 11.0 / 33.0 | 1.0 / 2.0 | 1.0 / 2.0 |
-| [PP-OCRv6 medium, tuned](https://github.com/robavelii/amharic-ocr) <sup>b</sup> | – | 12.8 / – | 2.8 / – | 0.2 / – |
-| [DocTR CRNN, dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) <sup>a</sup> | – | 14.9 / 42.3 | 2.1 / 8.1 | 7.1 / 21.0 |
+| *Reported by others on the same released files* | | | | |
+| [PP-OCRv6 medium, tuned](https://github.com/robavelii/amharic-ocr) <sup>a</sup> | – | 12.8 / – | 2.8 / – | 0.2 / – |
 | [Compact Amharic OCR](https://huggingface.co/Beeface/amharic-fidel-ocr-student) | 24.5 M | 17.2 / 44.9 | 4.0 / 6.4 | 2.9 / 6.0 |
 | [Surya, tuned independently](https://huggingface.co/kiyam/surya-fidel-amharic) | 470 M | 17.4 / 40.3 | 4.0 / 6.7 | 2.6 / 5.3 |
 | [CNN-BiLSTM with letter trigrams](https://github.com/cademasu/amharic-ocr) | – | 36.5 / 72.6 | – | – |
+| *Reported in the dataset's paper, on other test lines* <sup>b</sup> | | | | |
+| [Surya, tuned by the dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) | 470 M | 11.0 / 33.0 | 1.0 / 2.0 | 1.0 / 2.0 |
+| [DocTR CRNN, dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) | – | 14.9 / 42.3 | 2.1 / 8.1 | 7.1 / 21.0 |
 <!--/FULL-->
 
 ![Letters read wrong, by system](figures/systems.svg)
@@ -30,10 +31,7 @@ How to read this table:
 
 - **Quoted figures were not repeated by us.** Systems saw different training data (our reader also saw drawn lines, our letter model other Amharic
   text), and the cleaning of text before scoring differs. A gap of a point can come from that alone.
-- <sup>a</sup> **The dataset's paper** gives rounded figures by kind of text, scored after normalising punctuation and spaces. It describes test writers who are
-  not in the training part, while in the released files all 413 writers are in both, so its test lines may differ from the released ones. The same model,
-  tuned independently on the released files, is reported at 17.4 %.
-- <sup>b</sup> **PP-OCRv6** was scored without blank pictures (some labels belong to a picture that shows nothing). On the 17,831 pictures that are not blank by our
+- <sup>a</sup> **PP-OCRv6** was scored without blank pictures (some labels belong to a picture that shows nothing). On the 17,831 pictures that are not blank by our
   count, CaseOCR's CER is 11.75 % handwritten, 2.98 % typed and 0.65 % synthetic.
 - **Compact Amharic OCR** is by Lucia Yen Wanchi and Boniface Chukwuemeka Godwin (WiML at NeurIPS 2026). A [later version](https://neurips.cc/virtual/2026/180630)
   reports 7.90 % over all lines and 17.95 % on handwriting, as means over lines; ours are 6.10 % and 12.12 %.
@@ -41,8 +39,26 @@ How to read this table:
 - **Indra as published** got the same cut and straightened lines as our reader. The better of its two modes is shown.
 - **Tesseract** 5.3.4 uses its best Amharic model in single-line mode. It is made for print.
 
-We know of no system with a lower word error on the handwritten part, and of one with a lower letter error. On typed text at least three reported systems
-are better than ours.
+On handwriting we know of no lower error reported on the released files. On typed text PP-OCRv6 is slightly better than CaseOCR.
+
+### The figures in the dataset's paper
+
+<sup>b</sup> The [paper](https://doi.org/10.1007/s10032-026-00593-7) reports 11.0 % on handwriting and 1.0 % on typed and synthetic text for a tuned Surya
+model. We quote these figures from its [preprint](https://www.researchsquare.com/article/rs-8118465/latest.pdf) and keep them apart, because they were not
+measured on the files that are public today:
+
+| | In the paper | In the released files |
+|---|---|---|
+| Typed test lines | 15 % of 28,303, about 4,250 | 5,924 |
+| Synthetic test lines | 15 % of 60,000, about 9,000 | 6,052 |
+| Writers of test lines who are also in the training part | none | all 413 |
+
+A second sign: 105 synthetic test pictures in the released files are blank, while their labels hold whole sentences. A system that has not seen the
+labels cannot get below about 1.8 % there, and the paper's figure is 1.0 %. The scoring differs too: the paper puts punctuation in one form first.
+
+This says nothing against the paper's result; it only means the two tests are not the same. The tuned model of the paper is not public as far as we know, so we could
+not run it. An independent tuning of the same model, scored on the released files, is reported at 17.4 % on handwriting. A fair answer needs new pages, by
+writers outside the dataset, read by every public system. That is the next test we plan.
 
 ### Means over lines, with intervals
 

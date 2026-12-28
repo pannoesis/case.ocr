@@ -18,8 +18,9 @@
 ![A handwritten letter beside its reading](docs/screens/desk.png)
 
 CaseOCR reads Amharic, handwritten and printed, with a recognition model of 1.4 million parameters and a language model of the script. On the
-6,035 handwritten lines of the official Fidel test it gets 12.1 % of the letters wrong. The open model it started from gets 67.5 % wrong, and the
-only lower figure we found, 11.0 %, was reported for a model more than 300 times its size. It runs on an ordinary laptop without a graphics card.
+6,035 handwritten lines of the official Fidel test it gets 12.1 % of the letters wrong. The open model it started from gets 67.5 % wrong.
+No lower figure has been reported on these files that we know of, and the reader is a small fraction of the size of the others whose size is known. It runs on an
+ordinary laptop without a graphics card.
 
 > **Status: experimental.** The code, the predictions and the evaluation are open now. The model weights will be released soon, once this stage of
 > testing is done. Until then the reader can be tried [in the browser](https://documents.pannoesis.com).
@@ -72,23 +73,25 @@ choosing a model. CER is the share of letters read wrong, WER the share of words
 | **CaseOCR** | 1.4 M | 12.1 / 29.7 | 3.4 / 5.1 | 2.4 / 4.4 |
 | Indra as published | 1.4 M | 67.5 / 99.1 | 5.0 / 11.1 | 6.5 / 17.4 |
 | Tesseract 5.3.4 | – | 83.1 / 105.0 | 8.1 / 23.4 | 10.2 / 25.2 |
-| *As reported by others* | | | | |
-| [Surya, tuned by the dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) <sup>a</sup> | 470 M | 11.0 / 33.0 | 1.0 / 2.0 | 1.0 / 2.0 |
-| [PP-OCRv6 medium, tuned](https://github.com/robavelii/amharic-ocr) <sup>b</sup> | – | 12.8 / – | 2.8 / – | 0.2 / – |
-| [DocTR CRNN, dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) <sup>a</sup> | – | 14.9 / 42.3 | 2.1 / 8.1 | 7.1 / 21.0 |
+| *Reported by others on the same released files* | | | | |
+| [PP-OCRv6 medium, tuned](https://github.com/robavelii/amharic-ocr) <sup>a</sup> | – | 12.8 / – | 2.8 / – | 0.2 / – |
 | [Compact Amharic OCR](https://huggingface.co/Beeface/amharic-fidel-ocr-student) | 24.5 M | 17.2 / 44.9 | 4.0 / 6.4 | 2.9 / 6.0 |
 | [Surya, tuned independently](https://huggingface.co/kiyam/surya-fidel-amharic) | 470 M | 17.4 / 40.3 | 4.0 / 6.7 | 2.6 / 5.3 |
 | [CNN-BiLSTM with letter trigrams](https://github.com/cademasu/amharic-ocr) | – | 36.5 / 72.6 | – | – |
+| *Reported in the dataset's paper, on other test lines* <sup>b</sup> | | | | |
+| [Surya, tuned by the dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) | 470 M | 11.0 / 33.0 | 1.0 / 2.0 | 1.0 / 2.0 |
+| [DocTR CRNN, dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) | – | 14.9 / 42.3 | 2.1 / 8.1 | 7.1 / 21.0 |
 <!--/RESULTS-->
 
-<sup>a</sup> From the paper that introduced the dataset. It leaves out punctuation differences, and its test lines may not be the same as the released
-ones; an independent tuning of the same model on the released files is in the table too. <sup>b</sup> Without the test pictures that are blank. On
-the 17,831 pictures that are not blank by our count, CaseOCR's CER is 11.8 % handwritten, 3.0 % typed and 0.7 % synthetic.
+<sup>a</sup> Without the test pictures that are blank. Without them CaseOCR has 11.8 % handwritten, 3.0 % typed and 0.7 % synthetic.
+<sup>b</sup> The paper that introduced the dataset used a different division of it, with other numbers of test lines, and leaves out punctuation
+differences. These figures cannot be compared line by line with the rest ([why](docs/research/results.md#the-figures-in-the-datasets-paper)).
 
 ![Letters read wrong, by system](docs/research/figures/systems.svg)
 
-What this shows: on handwriting, CaseOCR is among the best systems reported and by far the smallest whose size is known. On typed text it is good but
-not the best. The figures of others are quoted, not repeated by us, and their training data and scoring differ in details.
+On handwriting, no lower error than CaseOCR's has been reported on the released files that we know of. The paper reports 11.0 % on its own test
+lines, with a model over 300 times larger. On typed text CaseOCR is good but not the best. Figures of others are quoted, not repeated by us, and
+training data and scoring differ in details.
 
 All writers of the test also wrote lines of the training part. On 38 writers whose hand our reader never saw, the error is about the same. The
 intervals, this split, and whole-page tests: **[docs/research/results.md](docs/research/results.md)**.
