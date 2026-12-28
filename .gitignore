@@ -1,0 +1,12 @@
+# papers, devices and logs of a running app: never in the repository
+/keep/
+*.log
+# the trained models are handed over separately
+/models/*
+!/models/README.md
+!/models/INDRA-MODEL-LICENSE.txt
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.env

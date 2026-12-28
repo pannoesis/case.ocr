@@ -1,0 +1,10 @@
+{
+ "id": "/", "name": "CaseOCR", "short_name": "CaseOCR", "description": "Papers and their reading, side by side.", "start_url": "/", "scope": "/", "display": "standalone",
+ "background_color": "#cfd6d8", "theme_color": "#e9eded",
+ "icons": [
+  {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "/icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "share_target": {"action": "/share", "method": "POST", "enctype": "multipart/form-data", "params": {"files": [{"name": "files", "accept": ["image/*", "application/pdf"]}]}}
+}

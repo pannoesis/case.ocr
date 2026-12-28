@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Indra as published",
+  "handwritten": 67.786,
+  "typed": 5.076,
+  "synthetic": 7.003
+ },
+ {
+  "name": "+ drawn lines",
+  "handwritten": 34.783,
+  "typed": 4.61,
+  "synthetic": 3.158
+ },
+ {
+  "name": "+ real lines",
+  "handwritten": 16.492,
+  "typed": 3.66,
+  "synthetic": 2.805
+ },
+ {
+  "name": "+ damaged copies, longer training",
+  "handwritten": 14.409,
+  "typed": 3.498,
+  "synthetic": 2.712
+ },
+ {
+  "name": "+ receipts, cards, contracts",
+  "handwritten": 14.377,
+  "typed": 3.495,
+  "synthetic": 2.694
+ },
+ {
+  "name": "+ letter model = CaseOCR",
+  "handwritten": 12.12,
+  "typed": 3.446,
+  "synthetic": 2.697
+ }
+]

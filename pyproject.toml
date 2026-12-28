@@ -1,0 +1,11 @@
+[project]
+name = "case-ocr"
+version = "0.1.0"
+description = "Reads Amharic and mixed-language papers, printed or handwritten, on an ordinary computer"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["F", "E9"]

@@ -1,0 +1,14 @@
+[
+ {
+  "name": "Indra as published",
+  "other_scripts": 8.03
+ },
+ {
+  "name": "Same weights, taught Amharic",
+  "other_scripts": 38.47
+ },
+ {
+  "name": "CaseOCR: a second reader behind a gate",
+  "other_scripts": 8.03
+ }
+]

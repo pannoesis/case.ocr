@@ -1,0 +1,122 @@
+[
+ {
+  "id": "letter-by-hand",
+  "title": "Letter by hand",
+  "note": "Written with a pen, photographed at an angle",
+  "page": {
+   "status": "read",
+   "words": 85,
+   "unsure": 7,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "work-permit",
+  "title": "Work permit form",
+  "note": "A printed form filled in by hand, with a table",
+  "page": {
+   "status": "read",
+   "words": 165,
+   "unsure": 15,
+   "unread": 1,
+   "own": false
+  }
+ },
+ {
+  "id": "crumpled",
+  "title": "Crumpled notes",
+  "note": "Real handwriting on a creased sheet",
+  "page": {
+   "status": "read",
+   "words": 104,
+   "unsure": 27,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "store-requisition",
+  "title": "Store requisition",
+  "note": "A long table with prices and totals",
+  "page": {
+   "status": "read",
+   "words": 165,
+   "unsure": 13,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "cash-voucher",
+  "title": "Cash receipt voucher",
+  "note": "Ticks, an amount and a stamp",
+  "page": {
+   "status": "read",
+   "words": 65,
+   "unsure": 6,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "letter-on-lines",
+  "title": "Letter on ruled paper",
+  "note": "Handwriting that follows the lines, or not",
+  "page": {
+   "status": "read",
+   "words": 96,
+   "unsure": 10,
+   "unread": 1,
+   "own": false
+  }
+ },
+ {
+  "id": "business-licence",
+  "title": "Business licence",
+  "note": "Two languages, one under the other",
+  "page": {
+   "status": "read",
+   "words": 154,
+   "unsure": 38,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "deposit-slip",
+  "title": "Bank deposit slip",
+  "note": "Digits in boxes, and an amount in words",
+  "page": {
+   "status": "read",
+   "words": 78,
+   "unsure": 15,
+   "unread": 0,
+   "own": false
+  }
+ },
+ {
+  "id": "worn-copy",
+  "title": "Worn copy",
+  "note": "A typed letter, copied too often",
+  "page": {
+   "status": "read",
+   "words": 146,
+   "unsure": 15,
+   "unread": 1,
+   "own": false
+  }
+ },
+ {
+  "id": "amharic-arabic",
+  "title": "Amharic and Arabic",
+  "note": "Two scripts, read in both directions",
+  "page": {
+   "status": "read",
+   "words": 47,
+   "unsure": 0,
+   "unread": 0,
+   "own": false
+  }
+ }
+]

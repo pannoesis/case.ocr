@@ -1,0 +1,363 @@
+[
+ {
+  "name": "CaseOCR",
+  "ours": true,
+  "by": "us",
+  "parameters": "1.4 M",
+  "handwritten": {
+   "cer": 12.12,
+   "cer_micro": 12.067,
+   "wer": 29.442,
+   "wer_micro": 29.654,
+   "exact": 8.053,
+   "lines": 6035,
+   "pages": 3029,
+   "cer_half": 0.807,
+   "cer_micro_half": 0.8,
+   "wer_half": 0.958,
+   "wer_micro_half": 0.927
+  },
+  "typed": {
+   "cer": 3.446,
+   "cer_micro": 3.385,
+   "wer": 5.003,
+   "wer_micro": 5.059,
+   "exact": 81.398,
+   "lines": 5924,
+   "pages": 2990,
+   "cer_half": 0.674,
+   "cer_micro_half": 0.665,
+   "wer_half": 0.815,
+   "wer_micro_half": 0.813
+  },
+  "synthetic": {
+   "cer": 2.697,
+   "cer_micro": 2.424,
+   "wer": 5.429,
+   "wer_micro": 4.422,
+   "exact": 63.516,
+   "lines": 6052,
+   "pages": 6052,
+   "cer_half": 0.315,
+   "cer_micro_half": 0.339,
+   "wer_half": 0.35,
+   "wer_micro_half": 0.355
+  },
+  "all": {
+   "cer": 6.101,
+   "cer_micro": 5.228,
+   "wer": 13.335,
+   "wer_micro": 11.291,
+   "exact": 50.813,
+   "lines": 18011,
+   "pages": 12071,
+   "cer_half": 0.374,
+   "cer_micro_half": 0.363,
+   "wer_half": 0.507,
+   "wer_micro_half": 0.487
+  }
+ },
+ {
+  "name": "CaseOCR without letter model",
+  "ours": true,
+  "by": "us",
+  "parameters": "1.4 M",
+  "handwritten": {
+   "cer": 14.359,
+   "cer_micro": 14.26,
+   "wer": 38.279,
+   "wer_micro": 38.215,
+   "exact": 2.717,
+   "lines": 6035,
+   "pages": 3029,
+   "cer_half": 0.797,
+   "cer_micro_half": 0.782,
+   "wer_half": 0.929,
+   "wer_micro_half": 0.904
+  },
+  "typed": {
+   "cer": 3.493,
+   "cer_micro": 3.431,
+   "wer": 5.004,
+   "wer_micro": 5.055,
+   "exact": 81.448,
+   "lines": 5924,
+   "pages": 2990,
+   "cer_half": 0.682,
+   "cer_micro_half": 0.68,
+   "wer_half": 0.816,
+   "wer_micro_half": 0.812
+  },
+  "synthetic": {
+   "cer": 2.692,
+   "cer_micro": 2.432,
+   "wer": 5.41,
+   "wer_micro": 4.414,
+   "exact": 63.566,
+   "lines": 6052,
+   "pages": 6052,
+   "cer_half": 0.317,
+   "cer_micro_half": 0.341,
+   "wer_half": 0.363,
+   "wer_micro_half": 0.355
+  },
+  "all": {
+   "cer": 6.865,
+   "cer_micro": 5.804,
+   "wer": 16.29,
+   "wer_micro": 13.535,
+   "exact": 49.059,
+   "lines": 18011,
+   "pages": 12071,
+   "cer_half": 0.384,
+   "cer_micro_half": 0.378,
+   "wer_half": 0.553,
+   "wer_micro_half": 0.53
+  }
+ },
+ {
+  "name": "Indra as published",
+  "ours": false,
+  "by": "us",
+  "parameters": "1.4 M",
+  "handwritten": {
+   "cer": 67.868,
+   "cer_micro": 67.529,
+   "wer": 99.771,
+   "wer_micro": 99.062,
+   "exact": 0.0,
+   "lines": 6035,
+   "pages": 3029,
+   "cer_half": 0.435,
+   "cer_micro_half": 0.39,
+   "wer_half": 0.346,
+   "wer_micro_half": 0.15
+  },
+  "typed": {
+   "cer": 5.049,
+   "cer_micro": 4.995,
+   "wer": 11.106,
+   "wer_micro": 11.124,
+   "exact": 29.068,
+   "lines": 5924,
+   "pages": 2990,
+   "cer_half": 0.669,
+   "cer_micro_half": 0.662,
+   "wer_half": 0.755,
+   "wer_micro_half": 0.735
+  },
+  "synthetic": {
+   "cer": 6.982,
+   "cer_micro": 6.527,
+   "wer": 18.961,
+   "wer_micro": 17.434,
+   "exact": 27.165,
+   "lines": 6052,
+   "pages": 6052,
+   "cer_half": 0.371,
+   "cer_micro_half": 0.397,
+   "wer_half": 0.683,
+   "wer_micro_half": 0.691
+  },
+  "all": {
+   "cer": 26.748,
+   "cer_micro": 21.401,
+   "wer": 43.454,
+   "wer_micro": 36.457,
+   "exact": 18.689,
+   "lines": 18011,
+   "pages": 12071,
+   "cer_half": 0.686,
+   "cer_micro_half": 0.611,
+   "wer_half": 0.959,
+   "wer_micro_half": 0.87
+  }
+ },
+ {
+  "name": "Tesseract 5.3.4",
+  "ours": false,
+  "by": "us",
+  "parameters": "",
+  "handwritten": {
+   "cer": 84.158,
+   "cer_micro": 83.076,
+   "wer": 107.066,
+   "wer_micro": 105.033,
+   "exact": 0.0,
+   "lines": 6035,
+   "pages": 3029,
+   "cer_half": 0.561,
+   "cer_micro_half": 0.408,
+   "wer_half": 0.532,
+   "wer_micro_half": 0.342
+  },
+  "typed": {
+   "cer": 8.248,
+   "cer_micro": 8.141,
+   "wer": 23.391,
+   "wer_micro": 23.401,
+   "exact": 2.819,
+   "lines": 5924,
+   "pages": 2990,
+   "cer_half": 0.654,
+   "cer_micro_half": 0.651,
+   "wer_half": 0.74,
+   "wer_micro_half": 0.722
+  },
+  "synthetic": {
+   "cer": 11.311,
+   "cer_micro": 10.219,
+   "wer": 27.701,
+   "wer_micro": 25.228,
+   "exact": 1.735,
+   "lines": 6052,
+   "pages": 6052,
+   "cer_half": 0.425,
+   "cer_micro_half": 0.445,
+   "wer_half": 0.748,
+   "wer_micro_half": 0.759
+  },
+  "all": {
+   "cer": 34.713,
+   "cer_micro": 27.89,
+   "wer": 52.876,
+   "wer_micro": 45.485,
+   "exact": 1.51,
+   "lines": 18011,
+   "pages": 12071,
+   "cer_half": 0.818,
+   "cer_micro_half": 0.723,
+   "wer_half": 0.945,
+   "wer_micro_half": 0.841
+  }
+ },
+ {
+  "name": "Surya, tuned by the dataset's authors",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "470 M",
+  "source": "https://doi.org/10.1007/s10032-026-00593-7",
+  "note": "a",
+  "handwritten": {
+   "cer_micro": 11.0,
+   "wer_micro": 33.0
+  },
+  "typed": {
+   "cer_micro": 1.0,
+   "wer_micro": 2.0
+  },
+  "synthetic": {
+   "cer_micro": 1.0,
+   "wer_micro": 2.0
+  },
+  "all": {
+   "cer_micro": 2.64,
+   "wer_micro": 7.29
+  }
+ },
+ {
+  "name": "PP-OCRv6 medium, tuned",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "",
+  "source": "https://github.com/robavelii/amharic-ocr",
+  "note": "b",
+  "handwritten": {
+   "cer_micro": 12.78
+  },
+  "typed": {
+   "cer_micro": 2.82
+  },
+  "synthetic": {
+   "cer_micro": 0.16
+  },
+  "all": {}
+ },
+ {
+  "name": "DocTR CRNN, dataset's authors",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "",
+  "source": "https://doi.org/10.1007/s10032-026-00593-7",
+  "note": "a",
+  "handwritten": {
+   "cer_micro": 14.9,
+   "wer_micro": 42.3
+  },
+  "typed": {
+   "cer_micro": 2.1,
+   "wer_micro": 8.1
+  },
+  "synthetic": {
+   "cer_micro": 7.1,
+   "wer_micro": 21.0
+  },
+  "all": {
+   "cer_micro": 6.9,
+   "wer_micro": 21.5
+  }
+ },
+ {
+  "name": "Compact Amharic OCR",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "24.5 M",
+  "source": "https://huggingface.co/Beeface/amharic-fidel-ocr-student",
+  "note": "",
+  "handwritten": {
+   "cer_micro": 17.17,
+   "wer_micro": 44.87
+  },
+  "typed": {
+   "cer_micro": 3.99,
+   "wer_micro": 6.36
+  },
+  "synthetic": {
+   "cer_micro": 2.88,
+   "wer_micro": 6.0
+  },
+  "all": {
+   "cer_micro": 6.92,
+   "wer_micro": 16.34
+  }
+ },
+ {
+  "name": "Surya, tuned independently",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "470 M",
+  "source": "https://huggingface.co/kiyam/surya-fidel-amharic",
+  "note": "",
+  "handwritten": {
+   "cer_micro": 17.36,
+   "wer_micro": 40.3
+  },
+  "typed": {
+   "cer_micro": 3.95,
+   "wer_micro": 6.65
+  },
+  "synthetic": {
+   "cer_micro": 2.59,
+   "wer_micro": 5.35
+  },
+  "all": {
+   "cer_micro": 6.85,
+   "wer_micro": 15.03
+  }
+ },
+ {
+  "name": "CNN-BiLSTM with letter trigrams",
+  "ours": false,
+  "by": "its authors",
+  "parameters": "",
+  "source": "https://github.com/cademasu/amharic-ocr",
+  "note": "",
+  "handwritten": {
+   "cer_micro": 36.48,
+   "wer_micro": 72.64
+  },
+  "typed": {},
+  "synthetic": {},
+  "all": {}
+ }
+]

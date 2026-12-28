@@ -1,0 +1,9 @@
+# ~/.cloudflared/case-ocr.yml : gives the app an address on the internet. Only this app is reachable through it.
+tunnel: <TUNNEL-ID>
+credentials-file: /home/<you>/.cloudflared/<TUNNEL-ID>.json
+protocol: http2
+no-autoupdate: true
+ingress:
+  - hostname: documents.example.com   # the same name as OCR_PUBLIC
+    service: http://127.0.0.1:5070
+  - service: http_status:404
