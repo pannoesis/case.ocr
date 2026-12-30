@@ -10,4 +10,5 @@ The question: **how well can a small model learn to read a low-resource script, 
 | [Results](results.md) | The official Fidel test, other systems, what each step brought, data efficiency, pages |
 | [Error analysis](errors.md) | Mistakes seen through the Ethiopic script: consonant, vowel, sound-alike letters, rare words |
 | [Reproduce it](reproduce.md) | From downloading the test to every number and figure on these pages |
+| [Training](../../training/README.md) | The code that made the models, step by step |
 | [How a page is read](pages.md) | The steps from a photograph to text, fields and tables |

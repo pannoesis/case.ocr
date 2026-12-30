@@ -17,13 +17,15 @@
 
 ![A handwritten letter beside its reading](docs/screens/desk.png)
 
-CaseOCR reads Amharic, handwritten and printed, with a recognition model of 1.4 million parameters and a language model of the script. On the
-6,035 handwritten lines of the official Fidel test it gets 12.1 % of the letters wrong. The open model it started from gets 67.5 % wrong.
-No lower figure has been reported on these files that we know of, and the reader is a small fraction of the size of the others whose size is known. It runs on an
+**State of the art on Amharic handwriting, with 1.4 million parameters.** CaseOCR reads handwritten and printed Amharic with a small recognition model and a
+language model of the script. On the 6,035 handwritten lines of the official Fidel test it gets 12.1 % of the letters wrong. The open model it
+started from gets 67.5 % wrong. The next best published result on the same files is 12.8 %. It reads English as well: 99.6 % of the letters right on
+99 office pages. The reader is a small fraction of the size of the others whose size is known. It runs on an
 ordinary laptop without a graphics card.
 
-> **Status: experimental.** The code, the predictions and the evaluation are open now. The model weights will be released soon, once this stage of
-> testing is done. Until then the reader can be tried [in the browser](https://documents.pannoesis.com).
+**Everything is open:** the [trained weights](https://github.com/pannoesis/case.ocr/releases/tag/weights-v1), the [training code](training/README.md),
+the app, the predictions and the evaluation. The code is under Apache 2.0. The weights derive from Indra OCR and keep its licence,
+[which limits their use](#credits-and-terms).
 
 ## The problem
 
@@ -52,9 +54,9 @@ how much: which mistakes come from the script, what a letter model of Amharic re
 1. **A language model inside the reader, with limits.** Joining a letter model to a reader is a known idea. Here it weighs runs of five letters, and
    it is held back where it could do harm: it cannot change digits,
    amounts or codes, and it stays silent where the reader is sure. It lowers word errors on handwriting from
-   38.2 % to 29.7 %.
-2. **It helps rare words too.** Words that never occur in the training text are read right more often with it (43.5 %) than without
-   it (38.6 %), as it learns how Amharic builds words and not only which are common.
+   38.4 % to 29.8 %.
+2. **It helps rare words too.** Words that never occur in the training text are read right more often with it (43.2 %) than without
+   it (38.2 %), as it learns how Amharic builds words and not only which are common.
 3. **Real data used sparingly.** One hour on drawn lines halves the errors on handwriting; ten minutes more with real lines mixed in halve them again.
    All training ran on one laptop.
 4. **No language is lost.** Fine-tuning the multilingual base on Amharic raised its errors on other scripts from 8 % to 38 %. Here
@@ -70,7 +72,7 @@ choosing a model. CER is the share of letters read wrong, WER the share of words
 | CER / WER, % | Parameters | Handwritten | Typed | Synthetic |
 |---|---|---|---|---|
 | *Read and scored here* | | | | |
-| **CaseOCR** | 1.4 M | 12.1 / 29.7 | 3.4 / 5.1 | 2.4 / 4.4 |
+| **CaseOCR** | 1.4 M | 12.1 / 29.8 | 3.3 / 4.8 | 2.5 / 4.9 |
 | Indra as published | 1.4 M | 67.5 / 99.1 | 5.0 / 11.1 | 6.5 / 17.4 |
 | Tesseract 5.3.4 | – | 83.1 / 105.0 | 8.1 / 23.4 | 10.2 / 25.2 |
 | *Reported by others on the same released files* | | | | |
@@ -83,13 +85,13 @@ choosing a model. CER is the share of letters read wrong, WER the share of words
 | [DocTR CRNN, dataset's authors](https://doi.org/10.1007/s10032-026-00593-7) | – | 14.9 / 42.3 | 2.1 / 8.1 | 7.1 / 21.0 |
 <!--/RESULTS-->
 
-<sup>a</sup> Without the test pictures that are blank. Without them CaseOCR has 11.8 % handwritten, 3.0 % typed and 0.7 % synthetic.
+<sup>a</sup> Without the test pictures that are blank. Without them CaseOCR has 11.8 % handwritten, 2.9 % typed and 0.7 % synthetic.
 <sup>b</sup> The paper that introduced the dataset used a different division of it, with other numbers of test lines, and leaves out punctuation
 differences. These figures cannot be compared line by line with the rest ([why](docs/research/results.md#the-figures-in-the-datasets-paper)).
 
 ![Letters read wrong, by system](docs/research/figures/systems.svg)
 
-On handwriting, no lower error than CaseOCR's has been reported on the released files that we know of. The paper reports 11.0 % on its own test
+On handwriting this is the lowest error we found reported on the released files when we last looked, on 30 December 2026. The paper reports 11.0 % on its own test
 lines, with a model over 300 times larger. On typed text CaseOCR is good but not the best. Figures of others are quoted, not repeated by us, and
 training data and scoring differ in details.
 
@@ -129,7 +131,7 @@ Six lines from that test, drawn at random (four handwritten, two typed), not cho
 
 | | |
 |---|---|
-| CaseOCR | መርዶክዮስና ንግሥት አስቴር **ባዘሏቸው** መሠረት + እንዲሁም እነሱ ራሳቸው **መንግ** |
+| CaseOCR | መርዶክዮስና ንግሥት አስቴር ባዘዟቸው መሠረት + እንዲሁም እነሱ ራሳቸው **መጥም** |
 | Tesseract | **ሥዩዶሃያ።ና** **ጫሠን** **=ጋኋጋቴር** **ኅግዘራ#ው** **መኋ** **4** **35ይ፦ሁ”** **ንጋኩኡ** **ራጓግቃታዎመ”** |
 | Indra as published | **ርጸግታአና** **ሓጥwግ** **ጆላቴნ** **ገዘዩችው** **ታ** **4** **ኃጓይሁ** **ኝገት** **ራትቸልመ** |
 
@@ -172,20 +174,35 @@ trained in this project. The reasoning behind each step, and what did not work, 
 account. Each visitor sees only their own papers, and they are deleted after 24 hours. It runs on a single computer, so it may be slow at
 busy times.
 
-**On your computer,** with the ten samples and without the models:
+**On your computer:**
 
 ```bash
 git clone https://github.com/pannoesis/case.ocr && cd case.ocr
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+bin/get-models.sh            # the weights, 124 MB, each file checked
 bin/demo.sh                  # http://127.0.0.1:5070
 ```
 
+Without `bin/get-models.sh` the ten sample papers still open, but new ones come back empty.
+
 The app shows a paper beside its reading, walks through the doubtful words, takes corrections, and gives text, Word, Excel, searchable PDF and
-JSON. Reading new papers needs the trained weights, which will follow soon
-([details](models/README.md)).
+JSON.
+
+**Single lines, from the command line:** `python3 benchmark/read_lines.py FOLDER_OF_LINE_PICTURES` prints each file name and its text.
 
 **Check the numbers:** `benchmark/` holds every line each system read, and a scoring script that needs only Python. See
 [Reproduce it](docs/research/reproduce.md).
+
+## Weights and training
+
+| | |
+|---|---|
+| [Weights](models/README.md) | Reader, line finder, gate and letter model, 48 MB; also as PyTorch checkpoints to train further |
+| [Training code](training/README.md) | From the downloads to the exported files: drawn lines, damage, label checks, letter model, reader, gate, finder |
+| [Fine-tune it](training/README.md#fine-tune-our-reader-on-your-own-lines) | On lines of your own, starting from our reader |
+
+It all ran on one laptop with a 6 GB graphics card. One step cannot be repeated from here: the last, short round of training used typefaces and
+documents we may not pass on. It changed the test results by less than 0.1 points, and the guide [says what it was](training/README.md#what-cannot-be-repeated-from-here).
 
 ## Limits
 
@@ -215,6 +232,8 @@ publish the test, the predictions and the errors, as here.
 | [`benchmark/`](benchmark/) | Predictions, scoring, error analysis, figures |
 | [`reader/`](docs/research/pages.md) | From a picture to text, fields and tables |
 | [`server/`](docs/API.md) | Keeps papers, keeps visitors apart, makes downloads |
+| [`training/`](training/README.md) | Everything that made the models |
+| [`models/`](models/README.md) | Where the weights go, and their licence |
 | `web/` | The page, in plain JavaScript |
 | `tests/` | `tests/run.sh` runs all that need no models |
 
@@ -223,3 +242,7 @@ publish the test, the predictions and the errors, as here.
 Built on Indra OCR by Datalab. Handwriting data from the Fidel dataset (upanzi). Every source and its licence:
 [docs/research/data.md](docs/research/data.md) and [THIRD_PARTY.md](THIRD_PARTY.md). The code is open under the
 [Apache License 2.0](LICENSE); data and models keep their own terms.
+
+**Before you build on the weights:** they are open to download, study, change and share, but not free of conditions. Indra's
+[model licence](models/INDRA-MODEL-LICENSE.txt) rules out, among other things, use by organisations with more than US$20 million in revenue or funding, and in products that
+compete with Datalab's own. The transcriptions they learned from are for non-commercial use (CC BY-NC-SA 4.0).

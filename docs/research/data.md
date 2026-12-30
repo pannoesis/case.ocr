@@ -10,6 +10,7 @@
 | [Amharic Wikipedia](https://dumps.wikimedia.org/amwiki/), 1 December 2026 | Letter model, text of drawn lines | 218,206 lines | CC BY-SA 4.0 |
 | [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2), `amh_Ethi`, test part | Letter model, text of drawn lines | 220,000 lines | ODC-By 1.0 |
 | Forms, receipts, names and amounts written by our own code | Letter model, drawn forms | 60,000 lines | our own |
+| Printed lines and letter pictures from documents that Ethiopian public offices publish | The last, short step of training the reader | | not ours to pass on; not in this repository |
 | About 70 Ethiopic typefaces | Drawing printed lines | | free to redistribute or open source, each under its own terms |
 | [Indra OCR](https://github.com/datalab-to/indra-ocr) model | Starting weights | 1.4 M parameters | AI Pubs Open RAIL-M, modified ([text](../../models/INDRA-MODEL-LICENSE.txt)) |
 
@@ -19,7 +20,8 @@ No outside OCR service was used to make training labels, and no person's private
 
 ## What is not in this repository
 
-The datasets, and for now the trained models, which will be released after the experimental stage. For the test, the repository holds what the systems read (`benchmark/predictions`), listed by file name;
+The datasets. [Scripts](../../training/README.md) fetch them from their own pages. The trained models are in the
+[release](../../models/README.md). For the test, the repository holds what the systems read (`benchmark/predictions`), listed by file name;
 the true text comes from the dataset itself, under its licence.
 
 ## Synthetic lines

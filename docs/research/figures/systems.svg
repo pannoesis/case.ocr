@@ -38,8 +38,8 @@ z
    </g>
    <g id="patch_3">
     <path d="M 196.060859 62.877703 
-L 227.503738 62.877703 
-L 227.503738 42.01033 
+L 227.704377 62.877703 
+L 227.704377 42.01033 
 L 196.060859 42.01033 
 z
 " clip-path="url(#pe4292c2240)" style="fill: #3a4fc4"/>
@@ -1735,7 +1735,7 @@ L 196.060859 27.504141
    </g>
    <g id="text_10">
     <!-- 12.1 -->
-    <g style="fill: #18202e" transform="translate(230.750795 55.410267) scale(0.105 -0.105)">
+    <g style="fill: #18202e" transform="translate(230.951433 55.410267) scale(0.105 -0.105)">
      <defs>
       <path id="Lato-Regular-31" d="M 3258 435 
 L 3258 0 
@@ -2358,8 +2358,8 @@ z
    </g>
    <g id="patch_14">
     <path d="M 481.154777 62.877703 
-L 541.159886 62.877703 
-L 541.159886 42.01033 
+L 540.379908 62.877703 
+L 540.379908 42.01033 
 L 481.154777 42.01033 
 z
 " clip-path="url(#pd24de5820a)" style="fill: #3a4fc4"/>
@@ -2463,11 +2463,11 @@ L 481.154777 27.504141
 " style="fill: none; stroke: #dfe3e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_20">
-    <!-- 3.4 -->
-    <g style="fill: #18202e" transform="translate(543.32459 55.410267) scale(0.105 -0.105)">
+    <!-- 3.3 -->
+    <g style="fill: #18202e" transform="translate(542.544612 55.410267) scale(0.105 -0.105)">
      <use xlink:href="#Lato-Regular-33"/>
      <use xlink:href="#Lato-Regular-2e" transform="translate(58 0)"/>
-     <use xlink:href="#Lato-Regular-34" transform="translate(81.600006 0)"/>
+     <use xlink:href="#Lato-Regular-33" transform="translate(81.600006 0)"/>
     </g>
    </g>
    <g id="text_21">
@@ -2635,8 +2635,8 @@ z
    </g>
    <g id="patch_25">
     <path d="M 678.217388 62.877703 
-L 712.449329 62.877703 
-L 712.449329 42.01033 
+L 713.282533 62.877703 
+L 713.282533 42.01033 
 L 678.217388 42.01033 
 z
 " clip-path="url(#p3b2578fe41)" style="fill: #3a4fc4"/>
@@ -2740,11 +2740,11 @@ L 678.217388 27.504141
 " style="fill: none; stroke: #dfe3e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_30">
-    <!-- 2.4 -->
-    <g style="fill: #18202e" transform="translate(714.614034 55.410267) scale(0.105 -0.105)">
+    <!-- 2.5 -->
+    <g style="fill: #18202e" transform="translate(715.447237 55.410267) scale(0.105 -0.105)">
      <use xlink:href="#Lato-Regular-32"/>
      <use xlink:href="#Lato-Regular-2e" transform="translate(58 0)"/>
-     <use xlink:href="#Lato-Regular-34" transform="translate(81.600006 0)"/>
+     <use xlink:href="#Lato-Regular-35" transform="translate(81.600006 0)"/>
     </g>
    </g>
    <g id="text_31">

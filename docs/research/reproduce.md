@@ -1,6 +1,6 @@
 # Reproduce it
 
-Everything on these pages can be recomputed from files that anyone can download. Three levels, from a minute to an evening.
+Almost everything on these pages can be recomputed from files that anyone can download. Four levels, from a minute to a weekend.
 
 ## 1. Check the scores (one minute, no models)
 
@@ -24,13 +24,16 @@ python3 benchmark/plots.py            # draws docs/research/figures from benchma
 
 ## 3. Read the test again
 
-This needs the trained weights, which will be released soon (see [models/README.md](../../models/README.md)). With them in `models/`:
-
 ```bash
 pip install -r requirements.txt
+bin/get-models.sh
 python3 benchmark/read_lines.py FOLDER_OF_LINE_PICTURES > mine.tsv
 python3 benchmark/score.py test_labels.csv mine.tsv
 ```
+
+## 4. Train it again
+
+[training/README.md](../../training/README.md) goes from the downloads to the exported models, and says which step cannot be repeated.
 
 ## The other systems
 
@@ -42,4 +45,4 @@ python3 benchmark/score.py test_labels.csv mine.tsv
 
 ## Machine
 
-Training: one laptop, NVIDIA RTX 3060 with 6 GB. The long training took 1.8 hours and the last one 1.5. Reading: the processor of the same laptop.
+Training: one laptop, NVIDIA RTX 3060 with 6 GB. The two main trainings took 1.8 and 1.5 hours, the last step about 1.5. Reading: the processor of the same laptop.

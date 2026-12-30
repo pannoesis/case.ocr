@@ -1,7 +1,10 @@
 # Results
 
-28 December 2026. CER is the share of letters read wrong, WER the share of words. Spaces and punctuation count. The exact rules are at the top of
+30 December 2026. CER is the share of letters read wrong, WER the share of words. Spaces and punctuation count. The exact rules are at the top of
 [`score.py`](../../benchmark/score.py).
+
+The figures for CaseOCR on the official test belong to the released weights, `weights-v1`. The experiments on the length of the letter model's runs and the tests on
+whole pages were made on 28 December with the reader one step earlier, before the office typefaces.
 
 ## The official Fidel test, 18,011 lines
 
@@ -11,8 +14,8 @@ All errors divided by all letters or words (*micro* average), as most authors re
 | CER / WER, % | Parameters | Handwritten | Typed | Synthetic |
 |---|---|---|---|---|
 | *Read and scored here* | | | | |
-| **CaseOCR** | 1.4 M | 12.1 / 29.7 | 3.4 / 5.1 | 2.4 / 4.4 |
-| CaseOCR without letter model | 1.4 M | 14.3 / 38.2 | 3.4 / 5.1 | 2.4 / 4.4 |
+| **CaseOCR** | 1.4 M | 12.1 / 29.8 | 3.3 / 4.8 | 2.5 / 4.9 |
+| CaseOCR without letter model | 1.4 M | 14.3 / 38.4 | 3.4 / 4.8 | 2.5 / 4.9 |
 | Indra as published | 1.4 M | 67.5 / 99.1 | 5.0 / 11.1 | 6.5 / 17.4 |
 | Tesseract 5.3.4 | – | 83.1 / 105.0 | 8.1 / 23.4 | 10.2 / 25.2 |
 | *Reported by others on the same released files* | | | | |
@@ -39,7 +42,7 @@ How to read this table:
 - **Indra as published** got the same cut and straightened lines as our reader. The better of its two modes is shown.
 - **Tesseract** 5.3.4 uses its best Amharic model in single-line mode. It is made for print.
 
-On handwriting we know of no lower error reported on the released files. On typed text PP-OCRv6 is slightly better than CaseOCR.
+On handwriting this is the lowest error we found reported on the released files, last looked up on 30 December 2026. On typed text PP-OCRv6 is slightly better than CaseOCR.
 
 ### The figures in the dataset's paper
 
@@ -56,7 +59,7 @@ measured on the files that are public today:
 A second sign: 105 synthetic test pictures in the released files are blank, while their labels hold whole sentences. A system that has not seen the
 labels cannot get below about 1.8 % there, and the paper's figure is 1.0 %. The scoring differs too: the paper puts punctuation in one form first.
 
-This says nothing against the paper's result; it only means the two tests are not the same. The tuned model of the paper is not public as far as we know, so we could
+This says nothing against the paper's result; it only means the two tests are not the same. We found no public copy of the tuned model of the paper, so we could
 not run it. An independent tuning of the same model, scored on the released files, is reported at 17.4 % on handwriting. A fair answer needs new pages, by
 writers outside the dataset, read by every public system. That is the next test we plan.
 
@@ -67,14 +70,14 @@ writers outside the dataset, read by every public system. That is the next test 
 <!--MACRO-->
 | | Lines | CER, mean over lines | WER, mean over lines | Lines without any mistake |
 |---|---|---|---|---|
-| CaseOCR, handwritten | 6,035 | 12.12 ± 0.81 | 29.44 ± 0.96 | 8.1 |
-| CaseOCR, typed | 5,924 | 3.45 ± 0.67 | 5.00 ± 0.81 | 81.4 |
-| CaseOCR, synthetic | 6,052 | 2.70 ± 0.32 | 5.43 ± 0.35 | 63.5 |
-| CaseOCR, all | 18,011 | 6.10 ± 0.37 | 13.33 ± 0.51 | 50.8 |
-| CaseOCR without letter model, handwritten | 6,035 | 14.36 ± 0.80 | 38.28 ± 0.93 | 2.7 |
-| CaseOCR without letter model, typed | 5,924 | 3.49 ± 0.68 | 5.00 ± 0.82 | 81.4 |
-| CaseOCR without letter model, synthetic | 6,052 | 2.69 ± 0.32 | 5.41 ± 0.36 | 63.6 |
-| CaseOCR without letter model, all | 18,011 | 6.86 ± 0.38 | 16.29 ± 0.55 | 49.1 |
+| CaseOCR, handwritten | 6,035 | 12.21 ± 0.81 | 29.61 ± 0.96 | 7.9 |
+| CaseOCR, typed | 5,924 | 3.40 ± 0.67 | 4.80 ± 0.81 | 83.1 |
+| CaseOCR, synthetic | 6,052 | 2.76 ± 0.31 | 5.90 ± 0.36 | 60.9 |
+| CaseOCR, all | 18,011 | 6.14 ± 0.37 | 13.48 ± 0.50 | 50.5 |
+| CaseOCR without letter model, handwritten | 6,035 | 14.44 ± 0.80 | 38.58 ± 0.94 | 2.6 |
+| CaseOCR without letter model, typed | 5,924 | 3.45 ± 0.68 | 4.78 ± 0.81 | 83.3 |
+| CaseOCR without letter model, synthetic | 6,052 | 2.77 ± 0.32 | 5.91 ± 0.37 | 61.0 |
+| CaseOCR without letter model, all | 18,011 | 6.90 ± 0.38 | 16.49 ± 0.55 | 48.7 |
 | Indra as published, handwritten | 6,035 | 67.87 ± 0.43 | 99.77 ± 0.35 | 0.0 |
 | Indra as published, typed | 5,924 | 5.05 ± 0.67 | 11.11 ± 0.76 | 29.1 |
 | Indra as published, synthetic | 6,052 | 6.98 ± 0.37 | 18.96 ± 0.68 | 27.2 |
@@ -94,11 +97,11 @@ lines that share no run of 18 letters with any training line.
 <!--NEW-->
 | CaseOCR on | Lines | CER, mean over lines | WER, mean over lines |
 |---|---|---|---|
-| all handwritten lines | 6,035 | 12.12 ± 0.81 | 29.44 ± 0.96 |
-| writers its reader never saw | 531 | 11.98 ± 3.13 | 30.64 ± 3.61 |
-| handwritten lines with new text | 4,460 | 12.41 ± 0.93 | 29.75 ± 1.10 |
-| all typed lines | 5,924 | 3.45 ± 0.67 | 5.00 ± 0.81 |
-| typed lines with new text | 1,638 | 3.36 ± 0.97 | 5.18 ± 1.13 |
+| all handwritten lines | 6,035 | 12.21 ± 0.81 | 29.61 ± 0.96 |
+| writers its reader never saw | 531 | 12.10 ± 3.14 | 31.13 ± 3.67 |
+| handwritten lines with new text | 4,460 | 12.52 ± 0.93 | 29.95 ± 1.08 |
+| all typed lines | 5,924 | 3.40 ± 0.67 | 4.80 ± 0.81 |
+| typed lines with new text | 1,638 | 3.31 ± 0.98 | 4.89 ± 1.14 |
 <!--/NEW-->
 
 The differences lie within the intervals: the result does not rest on known hands or remembered sentences.
@@ -117,7 +120,8 @@ All steps read the same official test lines. The network has the same size throu
 | + real lines | 16.49 | 3.66 | 2.81 |
 | + damaged copies, longer training | 14.41 | 3.50 | 2.71 |
 | + receipts, cards, contracts | 14.38 | 3.50 | 2.69 |
-| + letter model = CaseOCR | 12.12 | 3.45 | 2.70 |
+| + office typefaces | 14.44 | 3.45 | 2.77 |
+| + letter model = CaseOCR | 12.21 | 3.40 | 2.76 |
 <!--/LADDER-->
 
 ## What the letter model adds

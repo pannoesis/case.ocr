@@ -71,6 +71,12 @@ Each letter gets a probability of being right, fitted on writers held back from 
 whole line, and how well the letter fits its neighbours in Amharic. A word is as sure as its least certain letter, and words under 0.8 are marked
 for a person to check.
 
+## 7. Office typefaces, last
+
+Much of what offices print is set in a few proprietary typefaces that no free collection has. A last hour and a half at a small learning rate used letter
+pictures and lines from published office documents in those typefaces. On the Fidel test it changes little ([ladder](results.md#what-each-step-brought)); it was
+made for office paper. The material is not ours to pass on, so this one step is [not in the training code](../../training/README.md#what-cannot-be-repeated-from-here).
+
 ## What did not help
 
 - Thirteen changes of learning rate, batch size, share of real lines and strength of augmentation: none beat the starting settings.

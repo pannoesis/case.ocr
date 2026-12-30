@@ -30,9 +30,15 @@
   "synthetic": 2.694
  },
  {
+  "name": "+ office typefaces",
+  "handwritten": 14.439,
+  "typed": 3.451,
+  "synthetic": 2.771
+ },
+ {
   "name": "+ letter model = CaseOCR",
-  "handwritten": 12.12,
-  "typed": 3.446,
-  "synthetic": 2.697
+  "handwritten": 12.209,
+  "typed": 3.404,
+  "synthetic": 2.764
  }
 ]

@@ -11,8 +11,8 @@ In handwriting, 26 % of all mistakes get exactly one half of the letter right: t
 consonant. In print that share is 16 %, and there it is mostly the consonant that is misread. One mistake in six is about a space, not a letter: writers of Amharic
 often leave the gap between words unclear.
 
-3.1 % of the handwriting mistakes swap letters that sound the same (ሀ ሐ ኀ, ሰ ሠ, አ ዐ, ጸ ፀ). The most common of them is ሥ read
-as ስ, 141 times. A speaker would not call these errors. A fair measure for Amharic should report them apart, and we do.
+3.0 % of the handwriting mistakes swap letters that sound the same (ሀ ሐ ኀ, ሰ ሠ, አ ዐ, ጸ ፀ). The most common of them is ሥ read
+as ስ, 134 times. A speaker would not call these errors. A fair measure for Amharic should report them apart, and we do.
 
 ## Vowels
 
@@ -30,8 +30,8 @@ occur in the training text.
 
 ![Rare words](figures/rare-words.svg)
 
-The letter model helps in every group, also with the 9,441 words that the training text never contains: 38.6 % of them are read right
-without it, 43.5 % with it. It has learned how Amharic words are built, not only which words are frequent. The gap between never-seen and
+The letter model helps in every group, also with the 9,441 words that the training text never contains: 38.2 % of them are read right
+without it, 43.2 % with it. It has learned how Amharic words are built, not only which words are frequent. The gap between never-seen and
 frequent words is still 40 points, and that is the clearest direction for further work: morphology.
 
 ## What the numbers hide
