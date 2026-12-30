@@ -1,10 +1,14 @@
 # papers, devices and logs of a running app: never in the repository
 /keep/
 *.log
-# the trained models are handed over separately
+# the trained models come from the release: bin/get-models.sh
 /models/*
 !/models/README.md
 !/models/INDRA-MODEL-LICENSE.txt
+!/models/SHA256SUMS
+# what training downloads, makes and leaves behind
+/data/
+/runs/
 .venv/
 __pycache__/
 *.pyc

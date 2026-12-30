@@ -4,11 +4,13 @@
 |---|---|---|---|
 | [Indra OCR](https://github.com/datalab-to/indra), the engine | Datalab | Apache 2.0 | Installed as a library; not copied here |
 | Indra OCR, the published models | Datalab | AI Pubs Open RAIL-M (modified), text in `models/INDRA-MODEL-LICENSE.txt` | Read every script except Ethiopic, unchanged |
-| Amharic models (reader, line finder, script gate, letter model) | Pannoesis | Trained starting from, or beside, Indra's models. What derives from them stays under Indra's model licence | Not in this repository yet |
+| Amharic models (reader, line finder, script gate, letter model) | Pannoesis | AI Pubs Open RAIL-M (modified), as Indra's models, from which the reader and the finder were trained further | In the release `weights-v1`; `bin/get-models.sh` fetches them |
 | [Fidel dataset](https://huggingface.co/datasets/upanzi/fidel-dataset), images | Upanzi Network | CC BY 4.0 | Training; six test lines in `docs/research/examples`; single letters of it make up the handwriting on the sample papers |
 | The same, transcriptions | the same | CC BY-NC-SA 4.0 | Training and scoring; not copied here except the six lines shown as examples |
 | [Amharic Wikipedia](https://dumps.wikimedia.org/amwiki/) | its writers | CC BY-SA 4.0 | Text for the letter model and for drawn lines; not copied here |
 | [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) | Hugging Face | ODC-By 1.0 | The same |
+| [Wikidata](https://www.wikidata.org) | its editors | CC0 1.0 | Names of places and public figures for drawn forms, in `training/names` |
+| [Free Ethiopic typefaces](https://github.com/geezorg/legally-free-geez-fonts) | their designers | each its own; free to redistribute or open source | Drawn lines; `training/fetch/fonts.py` fetches them, not copied here |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | its authors | Apache 2.0 | Run for comparison; its readings are in `benchmark/predictions` |
 | ONNX Runtime, OpenCV, NumPy, Pillow, pypdfium2 | their authors | open source | Libraries |
 | Typefaces in `web/fonts` | Noto Serif Ethiopic, Abyssinica SIL, Lato | SIL Open Font License 1.1 | Cut down and renamed, see `web/fonts/LICENCES.txt` |
