@@ -1,0 +1,904 @@
+wikidata_id,am_label,en_label,am_aliases,en_aliases,classes
+Q115,ኢትዮጵያ,Ethiopia,,Federal Democratic Republic of Ethiopia|et,Q123480|Q3624078|Q6256
+Q1860,እንግሊዝኛ,English,,English (language)|English language,Q1097949|Q1288568|Q152559|Q20162172|Q33742|Q34770|Q399495
+Q3392,አባይ ወንዝ,Nile,,Bahr en Nīl|Nahr an Nil|Nahr an Nīl|Nile River|Nilus River|Nīl River|River Nile|Shihor|The Nile,Q4022
+Q3624,አዲስ አበባ,Addis Ababa,ሸገር,Addis Abäba|Finfinne,Q1057504|Q257391|Q486972|Q515
+Q5832,አክሱም,Axum,,Aksum|Axum town|Mint of Axum|ኣኽሱም?,Q515|Q690840
+Q13273,ሶዶኛ,Soddo,,Aymälläl language|Kistane|Soddo Gurage|Soddo language,Q1288568|Q34770
+Q13275,ሶማልኛ,Somali,,"Af Soomaali, Somali|Somali language|so",Q1288568|Q33742
+Q27811,አፋርኛ,Afar,,Adal|Afar language|Afaraf|Qafar|aa|’Afar Af,Q1288568|Q33742
+Q28244,አማርኛ,Amharic,am,am,Q1288568|Q33742
+Q29292,አርጎብኛ,Argobba,,Argobba language,Q1288568|Q34770
+Q33626,ሀደሪኛ,Harari,ሐረሪኛ|ሐረሬኛ,Harari language,Q1288568|Q34770
+Q33743,ምወሕርኛ,Muher,ሙኸርኛ|ምወሕር,Muher language,Q34770
+Q33786,ሲዳሞኛ,Sidamo,ሲዳምኛ,Sidama language|Wdd Manni Qoqqowu Mangisite Odoo|sid,Q1288568|Q33742
+Q33864,ኦሮምኛ,Oromo,ኦሮሚኛ,Afaan Oromo|Afaan Oromoo|Galla|Oromiffa|Oromo language|Oromoo|om,Q1288568|Q152559|Q34770
+Q33880,ስልጤኛ,Selti,,Selti language|Silt'e|Silt'e language|Siltʼe|Siltʼe language,Q1288568|Q34770
+Q34124,ትግርኛ,Tigrinya,ትግሪኛ,Tigrigna|Tigrinja|Tigrinya alphabet|Tigrinya language,Q1288568|Q34770
+Q34934,አውኛ,Awngi,,Awngi language,Q1288568|Q34770
+Q34999,ቡርጂኛ,Burji,,Bhumji|Burji language,Q1288568|Q34770
+Q35123,ቡሳኛ,Bussa,,Bussa language,Q1288568|Q34770|Q4085712
+Q35311,ድሜኛ,Dime,,Dime language|Dimé,Q1288568|Q34770
+Q35313,ዲዚኛ,Dizin,,Dizin language,Q1288568|Q34770
+Q35481,ከፋኛ,Kafa,,Kafa language|Kaffa language|Kefa language,Q1288568|Q34770
+Q35663,ቅማንትኛ,Qimant,,Qimant language,Q1288568|Q34770
+Q35664,ከምባትኛ,Kambaata,,Kambaata language,Q1288568|Q34770
+Q35667,ግዕዝ,Ge'ez,ልሣነ ግእዝ|ልሳነ ግዕዝ|ግእዝ,Ge'ez language|Geez|Geʽez|Giʻiz|gez,Q34770|Q38058796|Q436240|Q45762|Q839470
+Q35691,ሊቢዶኛ,Libido,,Libido language|Mareqo,Q1288568|Q34770
+Q35764,ሃመርኛ,Hamer,,Hamer language|Hamer-Banna,Q1288568|Q34770
+Q36342,ሻቦኛ,Shabo,,Chabu|Mikeyir|Shabo language,Q1288568|Q34770|Q4085712
+Q36344,ኦንጎትኛ,Ongota,,Birale|Birayle|Ongota language,Q1288568|Q33956|Q34770
+Q36353,ሳሆኛ,Saho,,Saho language,Q1288568|Q34770
+Q36943,ወላይትኛ,Wolayttattuwa,,Wolaita language|Wolaitta language|Wolaytta language,Q1288568|Q34770
+Q40556,የአፍሪካ ቀንድ,Horn of Africa,,HOA|Punt Peninsula|The Horn|the Horn|the Horn of Africa,Q34763
+Q44923,ቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ,Addis Ababa Bole International Airport,ቦሌ አውሮፕላን ማረፊያ|ቦሌ ዓለም አቀፍ ጥያራ ጣቢያ|አዲስ አበባ ቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ,ADD|Bole International Airport|HAAB,Q1248784|Q644371|Q94993988
+Q45685,ባንኮች የስፖርት ክለብ,CBE SA,ባንኮች የእግር ኳስ ክለብ,,Q476028
+Q56323,ጋሞጐፋ ዞን,Gamo-Gofa-Dawro,ጋሞኛ|ጋሞጎፋ ዞን,Gamo-Gofa-Dawro language,Q34770
+Q56336,ዶርዝኛ,Dorze,,Dorze language,Q1288568|Q34770
+Q56394,አገው,Agaw people,,Agau|Agew|Awngi,Q41710
+Q56527,ጫምታንግኛ,Xamtanga,,Agawinya language|Khamtanga language|Xamtanga language,Q1288568|Q34770
+Q56531,ባስኬቶኛ,Basketo,,Basketo language,Q1288568|Q34770
+Q56613,ሃድያኛ,Hadiyya,ሃዲያኛ,Hadiyya language,Q1288568|Q34770
+Q56615,ባይሶኛ,Baiso,,Baiso language|Bayso language,Q1288568|Q34770
+Q56622,ጌዴኦኛ,Gedeo,,Gedeo language,Q1288568|Q33742|Q34770
+Q56624,ኮንሶኛ,Konso,,Khonso|Konso language,Q1288568|Q33742
+Q56637,ዳሳናችኛ,Daasanach,,Daasanach language,Q1288568|Q34770
+Q56652,አላባኛ,Alaba-K’abeena,,Alaaba language|Alaba-K’abeena language|Allaaba language|Halaba language|Wanbasana,Q1288568|Q34770
+Q56809,ድራሻኛ,Dirasha,,Dirasha language,Q1288568|Q34770
+Q56883,አርቦርኛ,Arbore,,Arbore language,Q1288568|Q33742
+Q56910,ጋፋትኛ,Gafat,,Gafat language,Q34770|Q38058796|Q45762
+Q116203,ሙርሌ,Murle people,,,Q41710
+Q116685,ጣና ሐይቅ,Lake Tana,ጣና|ጣና ሃይቅ,Lake Dembea|Tsana|T’ana Hāyk|Ṭana Ḥäyq,Q23397
+Q137555,ኦጋዴን,Ogaden,,Ogadēn|Western Somalia,Q82794
+Q163619,ደብረ ታቦር,Debre Tabor,,,Q486972
+Q179829,የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን,Ethiopian Orthodox Tewahedo Church,ኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤተከርስቲያን|ኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤተክርስቲያን|ኢኦተቤ|የኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤተክርስቲያን,,Q1282276|Q879146
+Q189297,ዘመነ መሳፍንት,Zemene Mesafint,,Age of Princes|Era of Judges|Era of Princes|Zamana masafint,Q11514315
+Q190184,ሐረር,Harar,ሀረር|ሃረር|ሃረርን|ህረር,Gey|Harar Jugol|Harar-Gey|Hararghe|Harrar|Harär|Harärgeyi,Q1549591|Q515|Q702492
+Q190360,የማዕከላዊ ስታቲስቲክስ ኤጀንሲ,Ethiopian Statistical Service,,CSA|Central Statistical Agency|ESS,Q480242
+Q193486,ድሬዳዋ,Dire Dawa,ድሬ ዳዋ,,Q1057504|Q1549591|Q515
+Q193494,አፋር,Afar Region,አፋር ክልል|አፋር( ክልል),,Q1057504
+Q193781,የኢትዮጵያ ብሄራዊ አርማ,Emblem of Ethiopia,ኢትዮጵያ ብሄራዊ አርማ,,Q645466
+Q200127,ትግራይ ክልል,Tigray Region,ትግራይ,State of Tigray|Tigrai|Tigrai State|Tigray|Tigray Federal State|Tigray National Regional State|Tigray Regional National State|Tigray Regional State|Tigray State,Q1057504
+Q202107,ኦሮሚያ ክልል,Oromia Region,ኦሮሚያ,Oromia|Oromia Federal State|Oromia Regional National State|Oromiya|Oromiya Regional Government|Oromiyaa|Regional State of Oromia|Regional State of Oromiya,Q1057504
+Q202800,ሶማሌ ክልል,Somali Region,ሱማሌ ክልል,Somali,Q1057504
+Q202812,ቤተ እስራኤል,Beta Israel,ቤተ እሥራኤል|ፈላሻ,Ethiopian Jews,Q133311|Q41710
+Q203009,አማራ,Amhara Region,አማራ ክልል,Amhara,Q1057504
+Q203193,ደቡብ ብሔሮች ብሔረሰቦችና ሕዝቦች ክልል,"Southern Nations, Nationalities, and Peoples' Region",የደቡብ ብሔሮች ብሔረስቦችና ሕዝቦች|የደቡብ ብሔሮች ብሔረስቦችና ሕዝቦች ክልል|ደቡብ ብሔሮች ብሔረስቦችና ሕዝቦች|ደቡብ ክልል,SNNP Region|SNNPR,Q1057504|Q19953632
+Q206243,የኢትዮጵያ ብር,bir,ኢትዮጵያ ብር,ETB|Ethiopian birr|Ethiopian dollar,Q8142
+Q207521,መንግሥተ ኢትዮጵያ,Ethiopian Empire,አቢሲኒያ|የኢትዮጵያ መንግሥት|የኢትዮጵያ ንጉሠ ነገሥት መንግሥተ,Abisinia|Abissinia|Abyssinia|Abyssinian Empire|Empire of Abyssinia|Kingdom of Abyssinia,Q3024240
+Q207590,ላሊበላ,Lalibela,,,Q486972
+Q207635,ቤንሻንጉል-ጉምዝ ክልል,Benishangul-Gumuz Region,ቤንሻንጉል-ጉምዝ,Benshangul/Gumaz|Region 6,Q1057504
+Q207638,ጋምቤላ ሕዝቦች ክልል,Gambela Region,,Gambela Peoples' Region|Gambella,Q1057504
+Q211720,አፋር,Afar people,,Danakil,Q41710
+Q218861,ጎንደር ከተማ,Gondar,ጎንደር|ጐንደር,Gonder,Q1549591|Q515
+Q219725,የኢትዮጵያና የጅቡቲ የምድር ባቡር ድርጅት,rail transport in Ethiopia,,,Q104666804
+Q220907,የኢትዮጵያ ፕሪሚየር ሊግ,Ethiopian Premier League,,,Q15991303|Q18608583
+Q222420,ኮምቦልቻ,Kombolcha,,,Q486972
+Q224673,ጢያ,Tiya,,,Q532
+Q230269,ዝቋላ,Mount Zuqualla,,,Q8502
+Q241696,ሶማሌ,Somalis,,Somali|Soomaali,Q41710
+Q245233,የኢትዮጵያ አየር መንገድ,Ethiopian Airlines,የኢትዮጵያ|የኢትዮጵያ ዓየር መንገድ,ET|ETH|Ethiopian,Q46970
+Q257343,የኢትዮጵያ ዴሞክራቲክ ፓርቲ,Ethiopian Democratic Party,ኢዴፓ,Ethiopian Democratic Unity Party|United Ethiopian Democratic Party|United Ethiopian Democratic Party–Medhin,Q7278
+Q257411,የኢትዮጵያ ብሔራዊ እግር ኳስ ቡድን,Ethiopia men's national football team,,Ethiopia national football team,Q135408445
+Q257422,የኢትዮጵያ ሴቶች ብሔራዊ እግር ኳስ ቡድን,Ethiopia women's national football team,,,Q23905105
+Q257899,የፌደራል ፓርላማ,Federal Parliamentary Assembly,,,Q189445
+Q269545,ማኦ-ኮሞ ልዩ-ወረዳ,Mao-Komo special woreda,,,Q3569918|Q690840
+Q275435,ራስ ዳሸን,Ras Dashen,ራስ-ዳሽን,Ras Dejen|ራስ ዳሸን,Q8502
+Q302519,የአድዋ ድል,Battle of Adwa,አድዋ ጦርነት|የአድዋ ጦርነት,Battle of Adowa,Q178561
+Q303892,ዋማ ቦናያ,Wama Bonaya,,,Q690840
+Q304246,ሲግሞ (ወረዳ),Sigmo,,,Q690840
+Q318250,የኢትዮጵያ ሶማሊያ ጦርነት,Ogaden War,የሶማሊያ ጦርነት,Ethio-Somali War|Ethiopian-Somali War,Q198
+Q318674,ኦሮሞ,Oromo people,,Gala|Galla|Galla people|Gallas|Gallinyas|Ilma Orma|Orma|Oromo|Oromoo|Oromota,Q41710
+Q332319,መቀሌ,Mekele,መቐለ,Makale|Mek'elē|Mekelle|Mek’ele|Meqele,Q1549591|Q3569918|Q515
+Q351427,አዳማ,Adama,ናዝሬት,Adama Special Zone|Nazreth,Q219875|Q515
+Q352962,አዲስ አበባ ስታዲየም,Addis Ababa Stadium,,,Q1154710
+Q356382,ሀራሪ,Harari people,,,Q41710
+Q357101,አዲግራት,Adigrat,ዓዲግራት,,Q515
+Q374201,ዝዋይ ዱግዳ,Ziway Dugda,,,Q690840
+Q376295,ነቀምት,Nekemte,,Nakamti|Naqamtee,Q515|Q690840
+Q380096,አድዋ,Adwa,ዓድዋ,Adowa|Adwa town,Q515|Q690840
+Q382122,የአፋር ብሔራዊ ዴሞክራሲያዊ ፓርቲ,Afar National Democratic Party,,,Q7278
+Q385341,ጅማ,Jimma,,Gimma|Jima|Jimma Special Town,Q1549591|Q515|Q690840
+Q427036,ትግሬ,Tigray people,,Tigrayan|Tigrayans,Q41710
+Q456561,ግሸን ተራራ,Amba Geshen,አምባ አማራ|አምባ ግሸን|ግሸን አምባ,,Q8502
+Q464237,አማራ,Amhara people,,Amanarinya|Amarinnya|Amarinya|Amhara|Amharinya|Kuchumba,Q41710
+Q464695,ፋሲል ግቢ,Fasil Ghebbi,የነገሥታት ግቢ|ፋሲለደስ ግቢ,,Q210272|Q57831
+Q464699,ባሕር-ዳር,Bahir Dar,ባህር ዳር|ባህርዳር|ባሕር ዳር,,Q1549591|Q219875|Q515
+Q476803,ደጃዝማች,dejazmach,,dejaz,Q216353|Q56019
+Q478474,የኢትዮጵያ ቋንቋዎች,languages of Ethiopia,,,Q55958305
+Q495172,የኢትዮጵያ ንግድ ባንክ,Commercial Bank of Ethiopia,,CBE,Q848507
+Q504315,ሰሜን ብሄራዊ ፓርክ,Simien Mountains National Park,,,Q22698|Q46169
+Q532102,አሶሳ,Asosa,,Inzing,Q515
+Q532247,የኢትዮጵያ ቡና,Ethiopian Coffee FC,,,Q476028
+Q537717,የኢትዮጵያ እግር ኳስ ፌዴሬሽን,Ethiopian Football Federation,,EFF,Q1478443
+Q539919,ዳንጉር,Dangur,,,Q690840
+Q557397,አንኮበር,Ankober,,Ankobar,Q515
+Q595895,ደብረ ዳሞ,Debre Damo,,,Q456555
+Q608306,ጎንደር ዓፄ ቴዎድሮስ አየር ማረፊያ,Gondar Airport,,Azezo Airport|GDQ|HAGN,Q1248784|Q94993988
+Q626861,አርባ ምንጭ,Arba Minch,አርባምንጭ|ዓርባ ምንጭ,,Q515|Q690840
+Q630528,ዲባቴ,Dibate,,,Q690840
+Q648031,አርጎባ,Argobba people,,,Q41710
+Q655265,ግሽ አባይ,Gish Abay,,,Q3957
+Q662736,ሰራሮ,Seraro,,,Q486972|Q690840
+Q666087,መና (ወረዳ),Mana,,,Q690840
+Q673275,ወላይታ ሶዶ,Wolaita Sodo,ሶዶ|ዎላይታ ሶዶ,Soddo|Sodo|Wolayita Sodo|Wolayta Sodo,Q1549591|Q219875|Q486972|Q515
+Q673895,ዛይሴ-ዘርጉላኛ,Zayse-Zergulla,,Zargulla|Zayse-Zergulla language|Zaysete|Zaysé-Zergulla,Q1288568|Q34770
+Q682810,ሰቀላ (ወረዳ),Sekela,,,Q690840
+Q693640,ሶኮሩ (ወረዳ),Sokoru,,,Q690840
+Q704885,አርሲ ኦሮሞ,Arsi people,,Arisi|Arsi|Arsi Oromo|Arssi|Arusi people|Arussi,Q2531956|Q41710
+Q704915,አርሲ ነገሌ,Negele Arsi,,Arsi Negele|Negele,Q486972
+Q731020,ሻሸመኔ,Shashamane,,,Q515|Q690840
+Q740236,አሰላ,Assela,አሰላ ከተማ አስገባ,Asela|Assela,Q1549591|Q515|Q690840
+Q740499,ደብረ ዘይት,Bishoftu,,Debre Zeit,Q515|Q690840
+Q741581,ቆቂር,Seden Sodo,,Kokir|Seden Sodo Woreda,Q690840
+Q743859,እንዳስላሴ,Shire,,,Q515|Q690840
+Q745871,ጎባ,Goba,,Goba Town,Q515|Q690840
+Q755752,ደሴ,Dessie,,Dese|Dessye|Dixan,Q1549591|Q515
+Q755763,ጅጅጋ,Jijiga,ጂጂጋ,,Q1549591|Q515|Q690840
+Q755765,አዋሳ,Hawaasa,ሀዋሳ|ሃዋሳ,Hawaasa/Hawassa|sidaamu afoo,Q1549591|Q515
+Q762656,ጋምቤላ,Gambela,,Gambella|Gambēla,Q515
+Q770886,ፋሲል መዋኛ,Fasilides' Bath,የፋሲል መዋኛ|የፋሲል መዋኛ ቦታ|ፋሲለደስ መዋኛ,,Q6581615
+Q782845,አዋሽ ወንዝ,Awash River,,Awaash,Q4022
+Q784515,ያያ ጉለሌና ደብረ ሊባኖስ,Yaya Gulelena Debre Liban,,,Q690840
+Q787088,ኢባንቱ,Ibantu District,,,Q690840
+Q791635,የአዋሽ በሔራዊ ፓርክ,Awash National Park,,,Q22698|Q46169
+Q804881,የባሌ ተራሮች ብሔራዊ ፓርክ,Bale Mountains National Park,,Bale Mountain National Park,Q22698|Q46169
+Q804883,ባሌ ዞን,Bale Zone,,,Q219875
+Q808543,አምሃሪክ ሰርች,Baro River,,Upeno River,Q4022
+Q828005,ደርግ,Derg,,Provisional Military Government of Socialist Ethiopia,Q1197588|Q25424534|Q56061|Q59281
+Q843308,ተከዜ,Tekezé River,,Tacazze|Takkaze|Tekeze River,Q4022
+Q844307,ጉራጌ,Gurage people,,,Q41710
+Q867835,አቡነ ዮሴፍ ተራራ,Mount Abuna Yosef,,,Q8502
+Q882739,ጥቁር አባይ,Blue Nile,ብሉ ናይል|አባይ ወንዝ|ግዮን ወንዝ,Abai (river)|Abai River|Abai river|Abay (river)|Abay River|Abbai River|Abbay River|Al-Bahr al-azraq|Al-bahr al-Azraq|Blue Nile River|El Bahr el Azraq|El Bahr el Azraq River,Q4022
+Q905423,ዲላ,Dila,,,Q515|Q690840
+Q935851,ሺናሻ,Shinasha people,,,Q41710
+Q940315,ዳዎ,Dawo,,,Q690840
+Q947022,ኢትዮጵያ ኢትዮጵያ ኢትዮጵያ ቅደሚ,"Ethiopia, Ethiopia, Ethiopia be first",,,Q23691
+Q954810,ወላይታ,Wolaitans,,Wolaita people|Wolayto,Q41710
+Q960789,ጊኒር(ወረዳ),Ginir,,,Q690840
+Q965112,ቦዲቲ,Boditi,,,Q515|Q690840
+Q965262,ኮንሶ,Konso people,,Af-Kareti|Conso|Gato|Karate|Kareti|Komso|Konsinga,Q41710
+Q971375,ሸዋ,Shewa,,Central Ethiopia|Shoa|Shua,Q19953632
+Q972313,ሐብሩ,Habru,,,Q690840
+Q973048,ጠንታ (ወረዳ),Tenta,,,Q690840
+Q974511,መሰላ,Masela,,,Q690840
+Q977149,ቦንጋ,Bonga,,,Q515|Q690840
+Q978759,ውቕሮ,Wukro,,Wuqro,Q515
+Q1016325,ቡርጂ,Burji tribe,,,Q41710
+Q1024659,ደብረ ማርቆስ,Debre Marqos,,,Q486972
+Q1033855,ሐረሪ ሕዝብ ክልል,Harari Region,ሀረሪ ሕዝብ ክልል|ሃራሪ|ሐረሪ,Harari People's National Regional State,Q1057504
+Q1070673,ሲዳማ ክልል,Sidama Region,,,Q1057504
+Q1070718,አገው አዊ ዞን,Agew Awi Zone,አዊ ዞን,Awi Zone,Q219875
+Q1070736,ምዕራብ ጐጃም ዞን,Mirab Gojjam Zone,ምእራብ ጎጃም|ምዕራብ ጎጃም,West Gojam|West Gojjam,Q219875
+Q1070764,ጎጃም,Misraq Gojjam Zone,,East Gojam|East Gojjam,Q219875
+Q1081229,ይሐ,Yeha,,,Q532
+Q1110006,ሰቆጣ,Soqota,,,Q515
+Q1110016,አማርኛ እና አገውኛ,Injibara (Kossober),,,Q515
+Q1110026,ወልቂጤ,Welkite,,Wolkite,Q515|Q690840
+Q1110037,አጋሮ,Agaro,,,Q515|Q690840
+Q1134381,የጋምቤላ ሕዝቦች አንድነት ዲሞክራሲያዊ ንቅናቄ,Gambela People's Democratic Movement,,,Q7278
+Q1135107,ኦሮሞ ብሔራዊ ኮንግረስ,Oromo People's Congress,,,Q7278
+Q1145280,የኢትዮጵያ ሕዝቦች አብዮታዊ ዲሞክራሲያዊ ግንባር,Ethiopian People's Revolutionary Democratic Front,ኢ.ሕ.አ.ዴ.ግ|ኢህአዲግ|ኢህአዴግ|ኢሕአዴግ|ወያኔ,EPRDF,Q6138528
+Q1150986,አክሱም ጽዮን,Church of Our Lady Mary of Zion,አክሱም ጺዮን,Mariam Zion|ርዕሰ አድባራት ቅድስተ ቅዱሳን ድንግል ማሪያም ፅዮን,Q16970
+Q1157176,ደጋ ደሴት,Daga Island,,,Q23442
+Q1181637,ደብረ ብርሃን,Debre Berhan,ደብረ ብርሐን|ደብረብርሃን,,Q486972
+Q1182807,ደገሃቡር,Degehabur,,Dhagaxbuur,Q515
+Q1186157,ደኢሕዴን,Southern Ethiopian People's Democratic Movement,,,Q7278
+Q1186219,ኦሕዴድ,Oromo Democratic Party,,OPDO|Oromo Peoples' Democratic Organization,Q7278
+Q1186494,38 ኛ ሜሪዲያን ምስራቅ,38th meridian east,,38°E|meridian 38° east,Q32099
+Q1238770,አዲስ አበባ ዩኒቨርሲቲ,Addis Ababa University,,AAU|Haile Selassie I University|IAU-000106|University College of Addis Ababa|aau.edu.et|አዲስ አበባ ዩኒቨርሲቲ,Q3918
+Q1246740,መተማ,Metemma,,,Q515|Q902814
+Q1249786,አውራ,Aura,,,Q690840
+Q1266055,ጥስ እሳት,Blue Nile Falls,,Tis Abay,Q34038
+Q1266796,አምቦ,Ambo,,"Ambo, Ethiopia|Hagere Hiywet",Q515|Q690840
+Q1268669,ጠሩ,Teru,,,Q690840
+Q1270310,የነቺሳር ብሔራዊ ፓርክ,Nechisar National Park,,,Q46169
+Q1276270,የኢትዮጵያ ቴሌቭዥን,EBC,የ ኢትዮጵያ ቴሌቭዥን|የኢትዮጵያ ቴሌቪዥን,Ethiopian Television,Q4830453
+Q1376302,ቅንጅት ለአንድነትና ለዴሞክራሲ,Coalition for Unity and Democracy,ቅንጅት ለአንድነትና ለዲሞክራሲ ፓርቲ,,Q6138528
+Q1387874,አባላ,Abala,,,Q690840
+Q1468567,ቅዱስ ጊዮርጊስ የእግር ኳስ ቡድን,Saint George SC,ቅዱስ ጊዮርጊስ|ቅዱስ ጊዮርጊስ ቡድን,Saint George Sports Club,Q476028
+Q1474323,ጋሽ ወንዝ,Mareb River,,Gash|Mareb,Q4022
+Q1477631,ኦጋደን፡ ብሔራዊ፡፡ነጽነት፡ግንባር,Ogaden National Liberation Front,,ONLF,Q20642011|Q60531252
+Q1497399,ግራ አዝማች,Grazmach,,,Q56019
+Q1529783,ዋድላ,Wadla,,,Q690840
+Q1551078,ፓዌ ወረዳ,Pawe Special Woreda,,,Q3569918|Q690840
+Q1572644,ሐመር,Hamer people,,Banna|Bashada|Hamar|Hamar tribe,Q41710
+Q1651644,የማጎ ብሔራዊ ፓርክ,Mago National Park,,,Q46169
+Q1699287,ሕዝባዊ ወያኔ ሐርነት ትግራይ,Tigray People's Liberation Front,ሕወሐት,TPLF|Tigrai People's Liberation Front|Tigrayan People's Liberation Front|Tigre People's Liberation Front|Tigrean People's Liberation Front,Q4456236|Q7278
+Q1721029,ካፍቾ,Kafficho people,,Boro|Caffa|Caffina|Caffino|Gomaro|Gonga|Kafa|Kaffa|Kafico|Kefa|Kefinya|Shinasha,Q41710
+Q1752805,ሱርማ,Surma people,,,Q41710
+Q1794937,የክወጉ ህዝብ,Kwegu people,,,Q41710
+Q1967889,የኢትዮጵያ ብሔራዊ ባንክ,National Bank of Ethiopia,,,Q66344
+Q1982017,ሰሜን ተራራ,Semien Mountains,ሰሜን ተራሮች,Samen Mountains|Simien Mountains,Q46831
+Q1982564,የኢትዮጵያ መልክዐ ምድር,Geography of Ethiopia,,Ethiopia geography,Q46865913
+Q1984966,ሙገር ሲሚንቶ,Muger Cement,,,Q476028
+Q2033705,ወሎ,Wollo Province,,,Q3110808
+Q2111218,አዳማ ከተማ የእግር ኳስ ክለብ,Adama City F.C.,,Adama City FC,Q476028
+Q2142444,ደቅ ደሴት,Dek,,Deq,Q23442
+Q2189137,ይርጋለም,Irgalem,,Yirga Alem|Yirgalem,Q515
+Q2279371,መቅደላ,Amba Mariam,አምባ ማርያም,Magdala,Q515
+Q2306376,ወለጋ,Welega Province,,,Q3110808
+Q2308606,የአክሱም ሐውልት,Obelisk of Axum,አክሱም ሀውልት|የ አክሱም ሃውልት|የአክሱም ሀውልት|የአክሱም ሃውልት|የኣክሱም ሓውልት,Axum Stele|Obelisk of Axum (Axum Stele)|Stele of Axum,Q170980|Q178743
+Q2342311,ባቢሌ የዝሆን መጠለያ,Harar Wildlife Sanctuary,,Babile Elephant Sanctuary,Q473972
+Q2354276,ፍኖተ ሰላም,Finote Selam,,,Q515|Q690840
+Q2361764,ኮሜሻ,Komesha,,,Q690840
+Q2371358,ጻማይኛ,Tsamai,,Tsamai language,Q1288568|Q34770
+Q2374856,ጦሌ,Tole,,,Q690840
+Q2376156,ሰተማ,Setema,,,Q690840
+Q2378407,ጉባ ላፍቶ,Guba Lafto,,,Q690840
+Q2381608,አዳባ,Adaba,,,Q486972|Q690840
+Q2382572,ዶባ (ወረዳ),Doba,,,Q690840
+Q2391483,ቋራ(ወረዳ),Qwara,,,Q690840
+Q2391504,ቱሎ,Tulo,,,Q690840
+Q2393569,ሐረር ቢራ የእግር ኳስ ክለብ,Harrar Beer Bottling F.C.,,,Q476028
+Q2399966,ባሶ ሊበን,Baso Liben,,,Q690840
+Q2422429,ቦሴት,Boset,,,Q690840
+Q2429241,ወልደያ,Weldiya,ወልዲያ|ወልድያ,,Q515
+Q2472273,አዲስ ዘመን,Addis Zemen,,,Q486972
+Q2503561,አላማጣ,Allamata,,,Q486972
+Q2507539,ድሬ ዳዋ ዓለም አቀፍ አየር ማረፊያ,Aba Tenna Dejazmach Yilma International Airport,,DIR|HADR,Q1248784|Q644371|Q94993988
+Q2508811,መብራት ኃይል የእግር ኳስ ክለብ,EEPCO F.C.,መብራት ሃይል የእግር ኳስ ክለብ,EEPCO FC,Q476028
+Q2511832,ደብረ ሊባኖስ,Debre Libanos,,,Q44613
+Q2515425,በ1948 ዓ.ም. ተሻሽሎ የወጣ የኢትዮጵያ ሕገ መንግሥት,1955 Constitution of Ethiopia,,,Q7755
+Q2554505,ወህኒ,Wehni,አምባ ወህኒ|ወህኒ አምባ,Mount Wehni,Q40357|Q8502
+Q2570767,ባቱ,Batu,,,Q515|Q690840
+Q2576489,ወልወል,Welwel,,,Q3957
+Q2597088,አቃቂ,Akaki,,,Q188509|Q690840
+Q2599114,መንበረ ፀባዖት ቅድስት ሥላሴ,Holy Trinity Cathedral,,,Q56242225
+Q2610662,ቀይ ሽብር,Red Terror,,,Q11514315|Q1190554|Q1899269
+Q2630840,አዋሳ ከተማ የእግር ኳስ ክለብ,Awassa City F.C.,,Hawassa Kenema FC,Q476028
+Q2646407,በቆጂ,Bekoji,,,Q690840
+Q2654779,ገቺ,Gechi,,,Q690840
+Q2671159,ባሕር ዳር ግንቦት ሃያ ዓለም አቀፍ አየር ማረፊያ,Bahir Dar Airport,,BJR|HABD,Q1248784|Q94993988
+Q2671162,እንጦጦ,Mount Entoto,,,Q8502
+Q2690553,ጎንደር ዩኒቨርስቲ,University of Gondar,ጎንደር ዩኒቨርሲቲ,Gondar College of Medical Sciences|IAU-020167|UoG|ጎንደር ዩኒቨርስቲ,Q3918
+Q2707343,ሰባትቤት,Sebat Bet Gurage,ሰባት ቤት ጉራጌ,Sebat Bet Gurage language,Q1288568|Q34770
+Q2732889,ጎርጎራ,Gorgora,ማርያም ግምብ,,Q3957
+Q2750619,ሰመራ,Semera,,,Q486972
+Q2754082,ሆሣዕና,Hosaena,,Hosaina|Hosana|Hosanna,Q515|Q690840
+Q2811760,ሀይቅ,Hayq,ሐይቅ,Hayk,Q515
+Q2820216,አባይ ጮመን,Abay Chomen,,,Q690840
+Q2821455,አቤ ደንጎሮ,Abe Dongoro,,,Q690840
+Q2821604,አቢቹና ገኔ,Abichuna Gne'a,,,Q690840
+Q2823009,አጨፈር,Achefer,,,Q690840
+Q2823862,አዳ ጩቃላ,Ada'a,,,Q690840
+Q2823879,አዳዲ ማርያም,Adadi Mariam,አንፋር ደብረ ምሕረት ቅድስት ማርያም|አዳዲ ደብረ ምሕረት ቅድስት ማርያም,,Q16970
+Q2824040,አዳማ ዙሪያ,Adama Zuria,አዳማ,,Q690840
+Q2824059,አዳሚ ቱሉ እና ጂዶ ኮምቦልቻ,Adami Tullu and Jido Kombolcha,,,Q690840
+Q2824131,አዳ በርጋ,Adda Berga,,,Q690840
+Q2824138,አዲ አርቃይ,Addi Arkay,,,Q690840
+Q2824322,አዴት (ወረዳ),Yilmana Densa,,Adet,Q690840
+Q2825704,አፋምቦ,Afambo,,,Q690840
+Q2825718,አፍዴራ,Afdera,,,Q690840
+Q2826358,አጃሎ ሚጤ,Agalo Mite,,Agallo Mitte,Q690840
+Q2826421,አጋርፋ,Agarfa,,,Q690840
+Q2829449,ሀላባ ዞን,Halaba Kulito,ሀላባ ቁሊቶ,,Q515
+Q2832369,አሌ,Ale,,,Q690840
+Q2832403,አለፋ,Alefa,,,Q690840
+Q2832643,አለም ገና,Sebeta Hawas,,Alem Gena Woreda,Q690840
+Q2832649,አለማያ,Haramaya,,,Q515
+Q2841242,አማሮ,Amaro special woreda,,Amaro Special Woreda,Q3569918
+Q2841417,አማያ,Amaya,,,Q690840
+Q2841469,አምባሰል,Ambassel,,,Q690840
+Q2841793,የፈረንሳይ ኤምባሲ በኢትዮጵያ,"Embassy of France, Addis Ababa",,embassy of France in Ethiopia,Q3917681
+Q2842131,አምቦ (ወረዳ),Ambo Zuria,,Ambo,Q690840
+Q2843318,አሚኛ,Amigna,,,Q690840
+Q2844534,አሙሩ ጃርቴ,Amuru Jarte,,,Q690840
+Q2849236,አንፊሎ,Anfillo,,,Q690840
+Q2849718,አንጎላላ ጠራና አሳግርት,Angolalla Terana Asagirt,,,Q690840
+Q2850318,አንከሻ,Ankasha Guagusa,,,Q690840
+Q2850353,አንኮበር,Ankober,,Ankober woreda,Q690840
+Q2857654,አንጾኪያና ገምዛ,Antsokiyana Gemza,,,Q690840
+Q2860849,አረሮ,Arero,,,Q690840
+Q2861034,አርጎባ(ወረዳ),Argoba,,Argobba special woreda,Q3569918|Q690840
+Q2864413,አርሲ ነገሌ (ወረዳ),Arsi Negele,,,Q486972|Q690840
+Q2865904,አርቱማ ፉርሲና ጂሌ,Artuma Fursina Jile,,,Q690840
+Q2866336,አሳይታ (ወረዳ),Asayita,,,Q690840
+Q2866446,አሴኮ (ወረዳ),Aseko,,Aseko Woreda,Q690840
+Q2866757,አሶሳ (ወረዳ),Asosa,,Asosa woreda,Q690840
+Q2869834,አጽቢ,Atsbi,,,Q486972
+Q2874652,አወበል,Awabel,,,Q690840
+Q2874673,አዋሽ ፈንታሌ,Awash Fentale,,,Q690840
+Q2875010,አይራ ጉሊሶ,Ayra Guliso,,Aira Gullso,Q690840
+Q2877864,ባቢሌ (ወረዳ),Babille,,,Q690840
+Q2879292,ባሕር ዳር ዙሪያ,Bahir Dar Zuria,,,Q690840
+Q2880302,ባኮ ጢቤ,Bako Tibe,,,Q690840
+Q2881768,ባምባሲ,Bambasi,,,Q690840
+Q2882541,ባንጃ (ወረዳ),Banja,,,Q690840
+Q2891333,ባቲ (ወረዳ),Bati,,Baati,Q690840
+Q2892114,ሬማ ደሴት,Rema Island,,,Q23442
+Q2893465,ቤጮ,Becho,,,Q690840
+Q2893561,በደሌ ከተማ,Bedele,,,Q515|Q690840
+Q2893564,በደሌ (ወረዳ),Bedele Zuria,,Buno Bedele,Q690840
+Q2893566,በደኖ (ወረዳ),Bedeno,,Bedeno Woreda,Q690840
+Q2893815,"በጂ, ኦሮሚያ (ወረዳ)","Begi, Oromia",,,Q690840
+Q2894304,በለሳ,Belessa,,Velessa,Q690840
+Q2894614,ወገራ (ወረዳ),Wegera,,,Q690840
+Q2895030,በሎ ጀጎንፎይ,Belo Jegonfoy,,Belloe Jeganfoye,Q690840
+Q2896857,በርሃሌ,Berhale,,,Q690840
+Q2896892,በርበሬ (ወረዳ),Berbere,,,Q690840
+Q2896993,በረኸት,Berehet,,,Q690840
+Q2899109,ጭልጋ,Chilga,,,Q690840
+Q2900045,ቤተ አባ ሊባኖስ,Bete Abba Libanos,,Biete Abba Libanos,Q16970
+Q2900049,ቤተ ገብርኤል ወሩፋኤል,Bete Gebriel-Rufael,,Biete Gabriel-Rufael,Q16970
+Q2900050,ቤተ ጎለጎታ,Bete Golgota-Selassié,,Bete Golgota-Selassie,Q16970
+Q2900053,ቤተ ማርያም,Bete Maryam,,Biete Maryam,Q16970
+Q2900055,ቤተ መድኃኔ ዓለም,Biete Medhani Alem,,,Q16970
+Q2900058,ቤተ መርቆሬዎስ,Bete Merqorewos,,Biete Qeddus Mercoreus,Q16970
+Q2900059,ቤተ መስቀል,Bete Meskel,,Biete Meskel,Q16970
+Q2900447,በየዳ,Beyeda,,,Q690840
+Q2901588,ቢቡኝ,Bibugn,,,Q690840
+Q2902631,ቢላ ሰዮ,Bila Seyo,,,Q690840
+Q2902986,ብላቴ ወንዝ,Bilate River,,,Q4022
+Q2909148,ቦጂ,Boji,,,Q690840
+Q2909209,ቦቄ (ወረዳ),Boke,,,Q690840
+Q2909507,ቦሎሶ ሶሬ,Boloso Sore,,,Q690840
+Q2910804,ቦሬ (ወረዳ),Bore,,"Bore Woreda|Bore, Ethiopia|Bore, Oromia",Q690840
+Q2915203,የኢትዮጵያና አዳል ጦርነት,Ethiopian–Adal War,የአዳል ጦርነት,Abyssinian–Adal War,Q198
+Q2915799,መስቀል አደባባይ,Meskel Square,,,Q174782
+Q2917508,የኢትዮጵያ ሙዚቃ,music of Ethiopia,,Ethiopia music|Ethiopian music|music in Ethiopia,Q188451|Q75054287
+Q2919962,ደቡብ ወሎ ዞን,Debub Wollo Zone,ደቡብ ወሎ|ደቡብ ውሎ,South Wollo,Q219875
+Q2920063,እንፍራዝ,Emfraz,እምፍራዝ,Enfraz,Q515
+Q2920069,መርካቶ,Addis Mercato,,,Q132510
+Q2920079,ፎገራ,Fogera,,,Q690840
+Q2927733,ቡግና,Bugna,,,Q690840
+Q2927925,ቡለን (ወረዳ),Bulen,,Blullen,Q690840
+Q2928317,"ቡሬ, ኦሮሚያ (ወረዳ)","Bure, Oromia",,,Q690840
+Q2928321,ቡሬ ወምበራ,Bure Wemberma,,Burie Wonberma,Q690840
+Q2928329,ቡሬ ሙዳይቱ,Bure Mudaytu,,,Q690840
+Q2928812,ቡታጅራ,Butajira,,,Q515|Q690840
+Q2930042,ቤተ ደብረሲና,Biet Debre Sina,,,Q16970
+Q2930043,ቤተ ሚካኤል,Biet Mikael,,,Q16970
+Q2962056,ጨፌ ጎላና ደወራህሜዶ,Chefe Golana Dewerahmedo,,,Q690840
+Q2962195,ጨሊያ,Cheliya,,,Q690840
+Q2964388,ጮሌ,Chole,,,Q690840
+Q2964481,ጮራ (ወረዳ),Chora,,,Q690840
+Q2984811,መድን የእግር ኳስ ክለብ,Ethiopian Insurance F.C.,,,Q476028
+Q3011586,ዳባት (ወረዳ),Dabat,ዳባት(ወረዳ),,Q690840
+Q3012309,ዳሌ ላሎ,Dale Lalo,,,Q690840
+Q3012486,ዳሎል (ወረዳ),Dallol,,,Q690840
+Q3012969,ዳሞት ጋሌ,Damot Gale,,Damota Gale,Q690840
+Q3012972,ዳሞት ወይዴ,Damot Weyde,,Damota Woyde,Q690840
+Q3013540,ዳንግላ,Dangila,,Dangla,Q690840
+Q3013542,ዳንግላ,Dangila,,,Q515
+Q3015333,ዳኖ (ወረዳ),Dano,,,Q690840
+Q3016116,ዳሪሙ,Darimu,,,Q690840
+Q3016437,ዳሮሌቡ,Darolebu,,,Q690840
+Q3019225,ደወ,Dewe,,,Q690840
+Q3019273,ዳውንትና ደላንታ,Dawuntna Delant,,,Q690840
+Q3020792,ደባርቅ (ወረዳ),Debarq,ደባርቅ|ደባርቅ(ወረዳ),,Q690840
+Q3020793,ደባይ ጠላትገን,Debay Telatgen,,,Q690840
+Q3020931,ደብረ ሲና,Debre Sina,,,Q690840
+Q3020936,ደብረ ወርቅ,Debre Work,,,Q486972
+Q3020952,ደቡብ ኦሞ,Debub Omo Zone,,South Omo,Q219875
+Q3021070,ደደር,Deder,,,Q690840
+Q3021096,ዴዶ,Dedo,,,Q690840
+Q3021230,ደጋ ዳሞት,Dega Damot,,,Q690840
+Q3021233,ደጋ,Dega,,,Q690840
+Q3021287,ደሃና,Dehana,,,Q690840
+Q3021379,ደጀን (ወረዳ),Dejen,,,Q690840
+Q3022069,ደምበጫ (ወረዳ),Dembecha,,,Q690840
+Q3022072,ደምቢያ,Dembiya,,,Q690840
+Q3022296,ዴንዲ,Dendi,,,Q690840
+Q3023542,"ደራ, ኦሮሚያ (ወረዳ)",Dera,,,Q690840
+Q3023544,ደራ (ወረዳ),Dera,,,Q690840
+Q3024609,ደሴ ዙሪያ,Dessie Zuria,,Dese Zuriya|Desē Zurīya,Q690840
+Q3026870,ዲዴሳ,Didessa,,,Q690840
+Q3027724,ዲጋ ለካ,Diga Leka,,,Q690840
+Q3027739,ዲገሉና ጥጆ,Digeluna Tijo,,,Q690840
+Q3029342,ድሬ (ወረዳ),Dire,,,Q690840
+Q3032135,ጋዋዳኛ,Gawwada,,Ale language|Gawwada language,Q1288568|Q34770
+Q3033676,ዶዶላ,Dodola,,,Q690840
+Q3040652,ዱብቲ (ወረዳ),Dubti,,,Q690840
+Q3041120,ዱለቻ,Dulecha,,,Q690840
+Q3041541,ደርባ,Durba,,,Q486972
+Q3046799,እብናት (ወረዳ),Ebenat,እብናት(ወረዳ),,Q690840
+Q3049100,ኤፍራታና ግድም,Efratana Gidim,,,Q690840
+Q3049548,ኢጄሪ,Ejerie,,,Q690840
+Q3050360,ኮንታ ዞን,Konta Zone,,Ela,Q219875|Q3569918
+Q3050957,እሊዳር (ወረዳ),Elidar,,,Q690840
+Q3051784,ኤሉ (ወረዳ),Elu,,,Q690840
+Q3053701,እናርጅ እናውጋ,Enarj Enawga,,,Q690840
+Q3053710,እነብሴ ሳር ምድር,Enbise Sar Midir,,,Q690840
+Q3054081,እነማይ,Enemay,,,Q690840
+Q3054544,ዕንቁጣጣሽ,Enkutatash,እንቁጣጣሽ,Kudus Yohannes,Q1197685
+Q3056069,እረብቲ,Erebti,,,Q690840
+Q3058857,እስቴ (ወረዳ),Este,,,Q690840
+Q3061682,እዋ,Ewa,,,Q690840
+Q3064440,ፋጅታ ለኮማ,Faggeta Lekoma,ፋግታ ለኮማ,,Q690840
+Q3067029,ፋርጣ,Farta,,,Q690840
+Q3067952,ፈዲስ,Fedis,,,Q690840
+Q3068406,ፈንታሌ,Fentale,,,Q690840
+Q3085879,መከላከያ የእግር ኳስ ክለብ,Defence F.C.,,,Q476028
+Q3098702,ጋሴራና ጎሎልቻ,Gaserana Gololcha,,,Q690840
+Q3099626,ጋዎ ዳሌ,Gawo Dale,,,Q690840
+Q3100056,ገደብ,Gedeb Hassasa,,Gedeb,Q690840
+Q3100103,ደገም,Degem,,,Q690840
+Q3100263,አባያ,Abaya,,,Q690840
+Q3103836,ጌራ ምድርና ቀያ ገብርኤል,Gera Midirna Keya Gebriel,,,Q690840
+Q3103838,ገራ(ወረዳ),Gera,,,Q690840
+Q3103930,ግራር ጃርሶ,Gerar Jarso,,,Q690840
+Q3104466,ጊሼ ራቤል,Geshe,ግሼ ራቤል,Geshe Rabel,Q690840
+Q3104708,ገዋኔ (ወረዳ),Gewane,,,Q690840
+Q3105402,ግዳ ክረሙ,Gida Kiremu,,,Q690840
+Q3105404,ጊዳን,Gidan,,,Q690840
+Q3106653,ጊምቢ (ወረዳ),Gimbi,,,Q690840
+Q3106655,ጊምቢቹ,Gimbichu,,,Q690840
+Q3106713,ግንደ በረት,Ginde Beret,,,Q690840
+Q3107593,ግራዋ,Girawa,,,Q690840
+Q3109573,ጎባ,Goba,,,Q690840
+Q3110313,ጎሎልቻ,Gololcha,,,Q690840
+Q3110373,ጎማ,Gomma,,,Q690840
+Q3110437,ጎንጫ ሲሶ እንስ,Goncha Siso Enese,,Goncha Siso-Enese,Q690840
+Q3110446,ጎንደር ዙሪያ,Gondar Zuria,,,Q690840
+Q3111360,ጎሮ ኦሮሚያ,Goro,,,Q690840
+Q3111366,ጎሮ ጉቱ,Goro Gutu,,,Q690840
+Q3111786,ማይጨው,Maychew,,,Q486972
+Q3113831,ምስራቅ ሀረርጌ ዞን,Misraq Hararghe Zone,,East Hararghe Zone,Q219875
+Q3118745,ጓንጓ,Guangua,,,Q690840
+Q3118828,ጉባ,Guba,,,Q690840
+Q3118829,ጉባ ኮሪቻ,Guba Koricha,,,Q690840
+Q3118854,ጉዱሩ (ወረዳ),Guduru,,,Q690840
+Q3120758,ጉሊና,Gulina,,,Q690840
+Q3120794,ጉመር,Gumer,,,Q690840
+Q3121423,ጉቶ ዋዩ,Guto Wayu,,,Q690840
+Q3122373,ጎዛምን,Gozamin,,Guzamn,Q690840
+Q3125408,ሀብሮ,Habro,,,Q690840
+Q3125691,ቡሌ ሆራ,Bule Hora,,,Q690840
+Q3125694,ቡልጋ,Hagere Mariamna Kesem,,,Q690840
+Q3127565,ሀሮ ማያ(ወረዳ),Haro Maya,,,Q486972|Q690840
+Q3127995,ሀሩ(ወረዳ),Haru,,,Q690840
+Q3128735,ሀዋ ወለሌ,Hawa Welele,,,Q690840
+Q3135217,ሂዳቡ አቦቴ,Hidabu Abote,,,Q690840
+Q3138657,ሂጦሳ,Hitosa,,,Q690840
+Q3143013,ሁለት እጅ እንስ,Hulet Ej Enese,,,Q690840
+Q3143230,ሁምቦ,Humbo,,,Q690840
+Q3157020,ጃቢ ጠህናን,Jabi Tehnan,,,Q690840
+Q3160768,ጃማ (ወረዳ),Jama,,,Q690840
+Q3161614,ጃን አሞራ,Jan Amora,,,Q690840
+Q3162804,ጃርሶ,Jarso,,,Q690840
+Q3162805,ጃርሶ (ወለጋ),Jarso,,,Q690840
+Q3175104,መቱ,Metu,,Mettu,Q486972|Q515|Q690840
+Q3176822,ጀጁ,Jeju,,,Q690840
+Q3176850,ጀልዱ,Jeldu,,,Q690840
+Q3178986,ጅማ አርጆ,Jimma Arjo,,,Q690840
+Q3178988,ጅማ ጊዳሚ,Jimma Gidami,,,Q690840
+Q3178989,ጅማ ሆሮ,Jimma Horo,,,Q690840
+Q3178990,ጅማ ራሬ,Jimma Rare,,,Q690840
+Q3192267,ቃሉ (ወረዳ),Kalu,,,Q690840
+Q3194835,ከላላ,Kelala,,,Q690840
+Q3194974,ቀምቢብት,Kembibit,,,Q690840
+Q3194976,ከምከም,Kemekem,,Libo Kemkem,Q690840
+Q3195516,ቀርሳ,"Kersa, Hararge",,,Q690840
+Q3195518,ቀርሳ,Kersa,,Kersa Woreda,Q690840
+Q3195845,ቀወት,Kewet,,Qawat,Q690840
+Q3196964,ኪንዶ ኮይሻ,Kindo Koysha,,Kindo Koisha,Q690840
+Q3198140,ቆቦ (ወረዳ),Kobo,,,Q690840
+Q3198251,ቆፈሌ,Kofele,,,Q486972|Q690840
+Q3198395,ኮኮሳ,Kokosa,,,Q690840
+Q3198528,ኮምቦልቻ,Kombolcha,,,Q690840
+Q3198642,ኮነባ,Koneba,,,Q690840
+Q3198763,ኮንሶ ወረዳ,Konso Zone,,,Q219875
+Q3198977,ኮርሙክ (ወረዳ),Kormuk,,,Q690840
+Q3200182,ቋሪት,Kuarit,,,Q690840
+Q3200454,ቁኒ,Kuni,,,Q690840
+Q3200537,ቁርፋ ጨሌ,Kurfa Chele,,,Q690840
+Q3200672,ኩታበር,Kutaber,,,Q690840
+Q3200732,ቁዩ,Kuyu,,,Q690840
+Q3216542,ላሎ አሳቢ,Lalo Asabi,,,Q690840
+Q3219954,ላይ አርማጭሆ,Lay Armachiho,,,Q690840
+Q3219955,መራቤቴ (ወረዳ),Merhabete,መርሀቤቴ,,Q690840
+Q3219956,ላይ ጋይንት,Lay Gayint,,,Q690840
+Q3229039,ለጋምቦ,Legambo,,,Q690840
+Q3229049,ለገሂዳ,Legehida,,,Q690840
+Q3237714,"ሊበን, ኦሮሚያ",Liben,,,Q690840
+Q3241122,ሊሙ ቆሳ,Limmu Kosa,,,Q690840
+Q3241124,ሊሙ (ወረዳ),Limmu District,,,Q690840
+Q3241125,ሊሙ ሳቃ,Limmu Sakka,,,Q690840
+Q3258847,ሎሜ (ወረዳ),Lome,,Lume,Q690840
+Q3274259,ማቻከል,Machakel,,,Q690840
+Q3276482,ጣርማበር,Termaber,,,Q690840
+Q3276653,መቅደላ,Magdala,,,Q690840
+Q3282150,መልካ ባሎ,Malka Balo,,,Q690840
+Q3284756,ማም ምድርና ላሎ ምድር,Mam Midrina Lalo Midir,,,Q690840
+Q3285143,መና ሲቡ,Mana Sibu,,,Q690840
+Q3285608,ማንዱራ,Mandura,,,Q690840
+Q3301974,ርብ,Reb River,ርብ ወንዝ,,Q4022
+Q3303887,ሜዳ ዋለቡ,Meda Welabu,,,Q690840
+Q3304289,መጋሌ,Megale,,,Q690840
+Q3304812,መቄት,Meket,,,Q690840
+Q3305834,መንጅ (ወረዳ),Menge,,Menge woreda,Q690840
+Q3306002,ምንጃር እና ሸንኮራ,Minjarna Shenkora,,Menjar Shenkora|Menjarna Shenkora|Minjar Shenkora,Q690840
+Q3306141,መንዝ,Menz,,Manz,Q19953632
+Q3306257,መራዊ(ወረዳ),Mecha,,Merawi,Q690840
+Q3306658,መርቲ,Merti,,,Q690840
+Q3307179,ሜታ (ወረዳ),Meta,,,Q690840
+Q3307182,ሜታ ሮቢ,Meta Robi,,,Q690840
+Q3307331,መተማ (ወረዳ),Metemma,,,Q690840
+Q3312794,መይሶ፣ ኦሮሚያ(ወረዳ),"Mieso, Oromia",,Mieso woreda,Q690840
+Q3314275,ሚሌ,Mille,,,Q690840
+Q3317315,ሚያዝያ 27 አደባባይ,Miyazya 27 adebabay,,,Q174782
+Q3319332,ሞጆ,Mojo,,Modjo,Q3957|Q486972|Q690840
+Q3323932,ሞረትና ጅሩ,Moretna Jiru,,,Q690840
+Q3325049,ሞጣ,Mota,,,Q515
+Q3326979,ሞያሌ፣ ኦሮሚያ(ወረዳ),"Moyale, Oromia",,,Q690840
+Q3327847,ሙኔሳ,Munesa,,,Q690840
+Q3334631,ነዓኩቶ ለአብ,Na’akueto La’ab,,,Q16970
+Q3337870,ነጆ (ወረዳ),Nejo,,,Q690840
+Q3338054,ነንሰቦ,Nensebo,,,Q690840
+Q3342884,ኖሌ ካባ,Nole Kaba,,,Q690840
+Q3343373,ኖኖ (ኢሉባቡር),Nono Sele,,,Q690840
+Q3343374,ኖኖ,Nono,,"Nono, West Shewa|Nono, West Shewa, Oromia",Q690840
+Q3346443,ኑኑ ኩምባ,Nunu Kumba,,,Q690840
+Q3349066,ኦዳ ጎደሬ,Oda Buldigilu,,Oda Godere,Q690840
+Q3349300,ኦዶ ሻኪሶ,Odo Shakiso,,,Q690840
+Q3349510,ኦፋ,Oofa,,Offa,Q690840
+Q3352093,ኦሞ ናዳ,Omo Nada,,,Q690840
+Q3414897,ኩሃ,Qwiha,,,Q486972
+Q3434314,ባሌ ሮቤ,Robe,,Bale Robe,Q515|Q690840
+Q3434318,ሮቤ (ወረዳ),Robe,,,Q690840
+Q3443013,ስሙሮቢ ገላሎ,Simurobi Gele'alo,,,Q690840
+Q3443017,ያሎ (ወረዳ),Yalo,,,Q690840
+Q3443041,ተላላክ,Telalak,,,Q690840
+Q3444339,ሶፍ-ዑመር,Sof Omar Caves,,,Q2232001|Q35509
+Q3472289,ሳንጃ(ወረዳ),Sanja,,,Q690840
+Q3473789,ሳሲጋ,Sasiga,,,Q690840
+Q3474737,ሳይንት,Sayint,,,Q690840
+Q3474740,ሳዮ,Sayo,,,Q690840
+Q3477985,ሰካ ጨርቆሳ (ወረዳ),Seka Chekorsa,,Seka Chekorsa Woreda,Q690840
+Q3479998,ሴሩ (ወረዳ),Seru,,,Q690840
+Q3480862,ሰወይና,Seweyna,,,Q690840
+Q3481547,ሻሸመኔ (ወረዳ),Shashamene Zuria,,Shashamane,Q690840
+Q3481695,ሸበል በረንታ,Shebel Berenta,,,Q690840
+Q3481734,ሼክ ሁሴን,Sheikh Hussein,,,Q486972
+Q3481925,ሽርኮሌ,Sherkole,,,Q690840
+Q3481927,ሽርካ,Sirka,,,Q690840
+Q3482001,ሽዋሮቢት,Shewa Robit,ሸዋሮቢት|ወሎ ሸዋ ሮቢት,,Q486972
+Q3482960,ስቡ ሲሬ,Sibu Sire,,,Q690840
+Q3484086,ስማዳ,Simada,,,Q690840
+Q3484863,ሲናና ዲንሾ,Sinanana Dinsho,,,Q690840
+Q3485240,ሲርባ አባይ,Sirba Abbay,,Sirba Abay,Q690840
+Q3488785,ሶዶ ዙሪያ ወረዳ,Sodo Zuria,,Sodo Yushuwa,Q690840
+Q3491118,ሰቆጣ,Soqota,,,Q690840
+Q3501984,ግልገል አባይ,Lesser Abay River,,Gilgel Abay,Q4022
+Q3502932,ሱዴ,Sude,,,Q690840
+Q3504035,ሱጴና ሶዶ,Supena Sodo,,,Q690840
+Q3508617,መስመስኛ,Mesmes,,Mesmes language,Q34770|Q38058796|Q45762
+Q3513588,ታች ጋይንት,Tach Gayint,,,Q690840
+Q3514202,ሀደሌኤላ አፋር ኢትዮጵያ,Hadale'ela Afar,,Furse/Hadale'ela Afar Ethiopia|Hadale'ela Afar Ethiopia,Q690840
+Q3517176,ተሁለደሬ,Tehuledere,,,Q690840
+Q3517432,ተልተል,Teltele,,,Q690840
+Q3517952,ጠና (ወረዳ),Tena,,,Q690840
+Q3528019,ጉራጊኛ,Gurage,,Gurage languages,Q25295
+Q3529396,ጢሮ አፌታ,Tiro Afeta,,,Q690840
+Q3529978,ጢዮ (ወረዳ),Tiyo,,,Q690840
+Q3552120,ኡራጋ (ወረዳ),Uraga,,,Q690840
+Q3565370,ወሊሶና ጎሮ,Waliso,,Walisona Goro,Q690840
+Q3565576,ዋልማራ,Walmara,,,Q690840
+Q3566240,ወረ ጃርሶ,Wara Jarso,,,Q690840
+Q3567070,ወግድ,Wegde,,,Q690840
+Q3567218,ወንበራ,Wenbera,,,Q690840
+Q3567299,ወረ ባቦ,Warra Babo,,,Q690840
+Q3567302,ወረ ኢሉ,Were Ilu,,,Q690840
+Q3567304,ወረሞ ዋጀቱና ሚዳረማ,Mida Woremo,,Weremo Wajetuna Midarema,Q690840
+Q3567308,ወረታ,Wereta,,,Q515
+Q3569781,ወንጪ,Wonchi,,,Q690840
+Q3571228,ያቤሎ (ወረዳ),Yabelo,,,Q690840
+Q3571933,ያሶ,Yaso,,,Q690840
+Q3572032,ያዩ,Yayu,,,Q690840
+Q3573095,ዩብዶ,Yubdo,,,Q690840
+Q3639076,ቤተ አማኑኤል,Bet Amanuel,,,Q1931855
+Q3698039,የኢትዮጵያ ቀይ መስቀል ማኅበር,Ethiopian Red Cross Society,YaʼItyoṗyā qay masqal māh̲ebar,Ethiopia Red Cross|Red Cross of Ethiopia|YaʼItyoṗyā qay masqal māh̲ebar,Q1968122
+Q3779780,ጉና,Mount Guna,,,Q8502
+Q3888072,ሺታ,Shita people,,shīta,Q41710
+Q4294746,የትራንስፖርትና መገናኛ ሚኒስቴር,Ministry of Transport and Communications,,,Q19983480|Q2516426
+Q4476488,ኡራ ኪዳነምህረት,Ura Kidane Mehret,,Ura Kidane Mihret,Q16970
+Q4569951,የታኅሣሥ ግርግር,1960 Ethiopian coup attempt,,,Q25906438
+Q4663637,እንዳ አባ ገሪማ,Abba Garima Monastery,,,Q44613
+Q4666459,አበበ ቢቂላ ስታዲየም,Abebe Bikila Stadium,,,Q483110
+Q4680093,አዳማ ስታዲየም,Adama Stadium,,,Q483110
+Q4680095,"ቴክኖሎጂ ዩኒቨርሲቲ, አዳማ ሳይንስና ቴክኖሎጂ ዩኒቨርሲቲ",Adama Science and Technology University,አዳማ ዩኒቨርስቲ,"ASTU|IAU-000101|ቴክኖሎጂ ዩኒቨርሲቲ, አዳማ ሳይንስና ቴክኖሎጂ ዩኒቨርሲቲ",Q3918
+Q4681202,አዲስ ኮንቲኔንታል የጤና አጠባበቅ ኢንስቲትዩት,Addis Continental Institute of Public Health,,,Q3918
+Q4701848,አክሱም ዩኒቨርሲቲ,Aksum University,,AKU|IAU-000734|አክሱም ዩኒቨርሲቲ,Q3918
+Q4716058,አመድ በር,Alem Ber,,,Q486972
+Q4737322,መቀሌ አሉላ አባ ነጋ ዓለም አቀፍ አየር ማረፊያ,Alula Aba Nega Airport,,HAMK|MQX,Q1248784|Q62447|Q94993988
+Q4783674,ቦርከና ወንዝ,Borkana River,,,Q4022
+Q4783883,መገጭ,Magech River,,,Q4022
+Q4784581,በአርባ ምንጭ ዩኒቨርሲቲ,Arba Minch University,,AMU|IAU-001048|በአርባ ምንጭ ዩኒቨርሲቲ,Q3918
+Q4788771,አረካ,Areka,,Araka,Q515|Q690840
+Q4804806,አሸንዳ,Ashenda,,Shadey|Solel|The feast of Buhe,Q1197685
+Q4829934,አዋሳ ከነማ ስታዲየም,Awassa Kenema Stadium,,Hawassa International Stadium,Q483110
+Q4842597,ባህር ዳር ዩኒቨርስቲ,Bahir Dar University,ባህር ዳር ዩኒቨርሲቲ|ባሕር ዳር ዩኒቨርስቲ,BDU|IAU-001372|ባህር ዳር ዩኒቨርስቲ,Q3918
+Q4940000,ቦሎሶ ቦምቤ,Boloso Bombe,,,Q690840
+Q5212917,ዳሞት ፑላሳ,Damot Pulasa,,,Q690840
+Q5212918,ዳሞት ሶሬ,Damot Sore,,Damota Sore,Q690840
+Q5248541,ደብረ ኤሊያስ,Debre Elias,,,Q690840
+Q5248546,ደብረ ማርቆስ ዩኒቨርሲቲ,Debre Markos University,ደብረ ማርቆስ ዩኒቨርስቲ,DMU|IAU-003614|ደብረ ማርቆስ ዩኒቨርሲቲ,Q3918
+Q5248632,ደቡብ አቸፈር,Debub Achefer,,South Achefer,Q690840
+Q5255116,ደምበጫ,Dembecha,Dembecha|ደምበጫን,,Q515
+Q5261277,ዴራ,Dera,,,Q486972
+Q5276377,ድጉና ፋንጎ,Diguna Fango,,Duguna Pango,Q690840
+Q5277132,ዲማ,"Dima, Gojjam",,,Q486972
+Q5280195,የድሬዳዋ ዩኒቨርሲቲ,Dire Dawa University,,DDU|IAU-003743|ddu.edu.et|የድሬዳዋ ዩኒቨርሲቲ,Q3918
+Q5312499,ዱግዳ ዳዋ,Dugda Dawa,,,Q690840
+Q5376121,እምድብር,Endibir,,,Q515|Q690840
+Q5403540,የኢትዮጵያ ሲቪል ሰርቪስ ዩኒቨርሲቲ,Ethiopian Civil Service University,,ECSU|IAU-004834|ecsu.edu.et|የኢትዮጵያ ሲቪል ሰርቪስ ዩኒቨርሲቲ,Q3918
+Q5403583,ኢትዮ ቴሌኮም,ethio telecom,የኢትዮጵያ ቴሌኮሙኒኬሽን ኮርፖሬሽን|የኢትዮጵያ ቴሌኮምኒኬሽን ኮርፖሬሽን,ETC|Ethiopian telecommunication corporation,Q11371|Q1266169|Q1941618|Q4830453|Q6881511
+Q5423261,እዣ,Ezha,,,Q690840
+Q5520368,ጋሞ ዞን,Gamo Zone,,,Q219875
+Q5529672,ጌዴኦ,Gedeo people,,,Q41710
+Q5530360,ገላና,Gelana,,,Q690840
+Q5562960,የግንቦት 7 ፖለቲካዊ ፓርቲ,Ginbot 7,,,Q7210356
+Q5654075,ሀረማያ ዩኒቨርሲቲ,Haramaya University,ሀረማያ ዩኒቨርስቲ,Alemaya University|HRU|HU|IAU-007003|haramaya.edu.et|ሀረማያ ዩኒቨርሲቲ,Q3918
+Q5684692,ሀዋሳ ዩኒቨርስቲ,Hawassa University,ሃዋሳ ዩኒቨርሲቲ|ሐዋሳ ዩኒቨርሲቲ|አዋሳ ዩኒቨርሲቲ|ደቡብ ዩኒቨርሲቲ,HWU|IAU-007103|hu.edu.et|ሀዋሳ ዩኒቨርስቲ,Q3918
+Q5923010,ሆዞኛ,Hozo,,Hozo language,Q1288568|Q34770
+Q6055889,ኢንተርኔት በኢትዮጵያ,Internet in Ethiopia,,,Q74817647
+Q6088902,ቅዱስ እስጢፋኖስ ገዳም,Istifanos Monastery,ሐይቅ ቅዱስ እስጢፋኖስ አባ ኢየሱስ ሞኣ ገዳም,Hayq St.Estefanos Abune Iyasus Mo'a Monastery,Q44613
+Q6130080,የጢያ ትክል ድንጋይ,Tiya archaeological site,,Tiya|Tiya Stelae|Tiya Steles,Q1193753|Q178743|Q839954
+Q6192552,ጅጅጋ ዩኒቨርሲቲ,Jijiga University,ጅጅጋ ዩኒቨርስቲ,IAU-009914|JJU|Jigjiga University|ጅጅጋ ዩኒቨርሲቲ,Q3918
+Q6199299,ጅማ ዩኒቨርስቲ,Jimma University,,IAU-009932|JU|ju.edu.et|ጅማ ዩኒቨርስቲ,Q3918|Q45400320
+Q6410633,ኪንዶ ዲዳዬ,Kindo Didaye,,,Q690840
+Q6804362,መብራት ኃይል ስታዲየም,Mebrat Hail Stadium,,,Q483110
+Q6810561,መቐለ ዩኒቨርስቲ,Mekelle University,መቀሌ ዩኒቨርስቲ|መቐለ ዩኒቨርሲቲ,IAU-011555|MU|infomekelle.com|መቐለ ዩኒቨርስቲ,Q3918|Q811979
+Q6821677,መስቃን,Mesqan,,Mesqan language|Mäsqan,Q1288568|Q34770
+Q6823391,መተሓራ ስኳር የእግር ኳስ ክለብ,Metehara Sugar,,,Q476028
+Q6884590,የሚዛን-ቴፒ ዩኒቨርስቲ,Mizan Tepi University,,IAU-011976|MTU|የሚዛን-ቴፒ ዩኒቨርስቲ,Q3918
+Q6965851,ናርጋ ስላሴ,Narga Selassie,,,Q16970
+Q7070818,ኒያላ የስፖርት ክለብ,Nyala SC,,,Q476028
+Q7070821,ኒያላ ስታዲየም,Nyala Stadium,,,Q483110
+Q7189367,ጉዛራ,Guzara,,,Q486972
+Q7193675,ደንቀዝ,Danqaz,,,Q486972
+Q7221205,ደብረ ፀሐይ ቍስቋም,Kuskwam,,Qusquam,Q88291
+Q7221670,ራስ ግምብ,Ras gimb,,,Q23413
+Q7333290,ሪፍት ቫሊ ዩኒቨርስቲ,Rift Valley University College,,IAU-024626|RVU|Rift Valley College|Rift Valley University|ሪፍት ቫሊ ዩኒቨርስቲ,Q902104
+Q7442725,ሴባስቶፖል መድፍ,Sebastopol,,,Q1246258|Q4989906
+Q7445176,ሰዴ,Sede,,,Q486972
+Q7490547,ሻሸመኔ ከተማ,Shashemene City,,,Q476028
+Q7553234,ሶዶ (ወረዳ),Soddo Wereda,,Sodo|Sodo Woreda,Q690840
+Q7589363,ቅዱስ ዮሴፍ ት/ቤት,St. Joseph School,,,Q159334|Q1713379|Q2385804|Q9842
+Q7590447,ቅድስት ማርያም ዩኒቨርሲቲ ኮሌጅ,St. Mary's University,,"St. Mary's University Addis Ababa|St. Mary's University College|St. Mary's University Ethiopia|St. Mary's University, Ethiopia|smuc.edu.et|ቅድስት ማርያም ዩኒቨርስቲ",Q38723|Q45400320
+Q7893827,ዩኒቲ ዩኒቨርስቲ,Unity University,ዩኒቲ ዩኒቨርስቲ ኮሌጅ,IAU-017103|UU|ዩኒቲ ዩኒቨርስቲ,Q902104
+Q7971367,ቤተ ጊዮርጊስ,Church of Saint George,,"Abora Giyorgis|Bete Giyorgis|Church of Saint George, Lalibela",Q16970|Q1931855
+Q8029709,ዎላይታ ዞን,Wolayita Zone,ወላይታ ዞን,Wolaita|Wolayta,Q219875
+Q8030333,ወለጋ ዩኒቨርሲቲ,Wollega University,,IAU-021323|WOU|wollegalibrary.com|ወለጋ ዩኒቨርሲቲ,Q3918
+Q8051517,የለጥ ቅዱስ ጊዮርጊስ,"Yelet Giorgis Church, Bulga",,,Q16970
+Q8052169,ይምርሃነ ክርስቶስ,Yemrehana Krestos Church,,,Q16970
+Q9033757,መትራሃ,Mitraha,,Mitra|Mitraa,Q23442
+Q10891328,ነፋስ መውጫ,Nefas Mewcha,,,Q515
+Q10984536,ጂራን,Jiren,,,Q486972
+Q10999130,የኢትዮጵያ ሲቪል ኤቪዬሽን ባለሥልጣን,Ethiopian Civil Aviation Authority,,,Q327333
+Q12060757,ኢንተርናሽናል ኮምዩኒቲ ትምህርት ቤት,International Community School of Addis Ababa,,,Q3914
+Q12352449,መካን,Mekan people,,Me'en|Men|Mieken|Surma|Suro|Tishana,Q41710
+Q13143039,የኢትዮጵያ ብሔርተኝነት,Ethiopian nationalism,,,Q12909644
+Q13143231,ሂራብ,Hirab,,,Q41710
+Q13143510,መሎኛ,Melogna,,,Q34770
+Q13143559,መናና ሃረና ቡሉክ,Mennana Harena Buluk,,,Q690840
+Q13143564,መቱ (ወረዳ),Metu,,,Q690840
+Q13143574,መኪና መድሃኔ አለም,Makina Medhane Alem,መቸና መድሃኔ አለም|መቼና መድኃኔ አለም,Emakina Medhane Alem|Èmäkina Mädhane Aläm,Q16970|Q64732764
+Q13143607,ሙሎና ሱሉልታ,Mulona Sululta,,,Q690840
+Q13143704,ራይቱ,Rayitu,ራያቱ,,Q690840
+Q13143708,ራያ,Praya,,,Q41710
+Q13143772,ሰዜኛ,Shinasa,,,Q34770
+Q13143795,ሲያደበርና ዋዩ እንሳሮ,Siyadebrina Wayu Ensaro,,,Q690840
+Q13143883,ሶክ,Sok,,,Q41710
+Q13143904,ሸዋሃ,Shewaha,,,Q64732764
+Q13143905,ሸኮ,Sheko,,,Q41710
+Q13144018,ቀፊቾ,k’efīcho,,,Q41710
+Q13144051,ቃሉ,k’alu,,,Q41710
+Q13144061,ቃጫማ,k’ach’ama,,,Q41710
+Q13144222,ባሻ,basha,,,Q216353
+Q13144226,ባቹማ,Bachuma,,,Q41710
+Q13144241,ቤተልሔም,Biete Lehem,,,Q16970
+Q13144259,ቦሮኛ,baronya,,,Q34770
+Q13144565,ኑየር,Nuyeri,,,Q41710
+Q13144646,አሪ,Ari,,,Q486972
+Q13144707,አዩፕ,Ayup,,,Q41710
+Q13144722,አደሬ,āderē,,,Q41710
+Q13144747,ኢሳ,īsa,,,Q41710
+Q13144955,እዣኛ,Ezgana,,,Q34770
+Q13145071,ከፊቾ,kefīcho,,,Q41710
+Q13145073,ኩሎ,Kullo,,,Q41710
+Q13145165,ወይጦ,Woito,,,Q41710
+Q13145178,ዋሸራ,Washera,,,Q3257686
+Q13145215,ውጫሌና ጂዶ,Wuchalena Jido,,,Q690840
+Q13145259,ዛይኛ,Zayani,,,Q34770
+Q13145591,የአዳም መቃብር,Tomb of Adam,,,Q41176|Q53060
+Q13146070,ደሴ (ወረዳ),Dessie,,,Q690840
+Q13146114,ዱግዳ ቦራ,Dugda Bora,,,Q690840
+Q13146340,ጉምዝ,gumizi,,,Q41710
+Q13146346,ጉጂ,Guji,,,Q41710
+Q13146370,ግሎጎ,Gilogo,,,Q64732764
+Q13146400,ጎላ ኦዳና መዩሙልኬ,Gola Odana Meyumuluke,,,Q690840
+Q13146428,ጥሊሊ,Tilili,,,Q486972
+Q13146482,ጪሮ (ወረዳ),Chiro,,,Q690840
+Q13146490,ጫራኛ,Chara,,,Q34770
+Q13386554,የአፋር ነጻ አውጪ ግንባር ፓርቲ,Afar Liberation Front,,,Q7278
+Q14201325,ቦሌ,Bole,,,Q149621
+Q14201895,አራዳ ክፍለ ከተማ,Arada,,,Q149621
+Q15222316,ጉርዳሞሌ፥ ኦሮሚያ,Guradamole,,,Q690840
+Q15253216,መስቃን,Meskane,,,Q690840
+Q16146930,የአዲስ አበባ ከንቲባ,Mayor of Addis Ababa,,,Q4164871
+Q16168630,የደቡብ ኮሪያ እና የኢትዮጵያ ግንኙነት,Ethiopia–South Korea relations,,Ethiopia-South Korea relations|South Korea-Ethiopia relations|South Korea–Ethiopia relations,Q15221623
+Q16250141,የአዲስ አበባ ቀላል ባቡር,Addis Ababa Light Rail,,,Q1268865
+Q16825402,አዲስ ከተማ,Addis Ketema,,,Q149621|Q219875
+Q16826466,አቃቂ ቃሊቲ,Akaky Kaliti,,,Q149621|Q219875
+Q16838193,ዳሽን ቢራ FC,Dashen Beer FC,,,Q476028
+Q16891952,ጉለሌ,Gullele,,,Q149621
+Q16893515,ቂርቆስ ክፍለ ከተማ,Kirkos,,,Q149621
+Q16893565,ኮልፌ ቀራንዮ,Kolfe Keranio,,,Q149621
+Q16894144,ልደታ ክፍለ ከተማ,Lideta,,,Q149621
+Q16895860,ንፋስ ስልክ ላፍቶ,Nifas Silk-Lafto,,,Q149621
+Q16904030,የካ ክፍለ ከተማ,Yeka,,,Q149621
+Q16951314,መቀሌ የቴክኖሎጂ ተቋም,Mekelle Institute of Technology,,MIT|መቀሌ የቴክኖሎጂ ተቋም,Q38723
+Q16963584,ዎላይታ ድቻ,Wolayta Dicha,,,Q476028
+Q16977966,ሙኸርና አክሊል,Muhor Na Aklil,,,Q690840
+Q17424276,የኢትዮጵያ ከ20 አመት በታች ብሄራዊ ቡድን,Ethiopia national under-20 football team,,,Q6979593
+Q17447305,ካማሺ,Kamashi,,,Q690840
+Q18350858,ደብረ ብርሃን ዩኒቨርሲቲ,Debre Berhan University,ደብረ ብርሀን ዩኒቨርስቲ,DBU|Debre Birhan University|IAU-003613|ደብረ ብርሃን ዩኒቨርሲቲ,Q3918
+Q18391959,የሳይንስና ቴክኖሎጂ መረጃ ማዕከል,Science and Technology Information Center,,,Q43229
+Q19376740,ካፍላ ሸርራሮ ብሄራዊ ፓርክ,Kafta Sheraro National Park,,,Q46169
+Q19572743,ገብረ ማርያም ትምህርት ቤት,Lycée Guebre-Mariam,,,Q106915632|Q2511322|Q3591588
+Q20622016,መልካ ሶዳ,Malka Soda,,,Q690840
+Q20624434,ቀርሳና ቆንዳልቲ,Kersana Kondaltiti,,,Q690840
+Q20625079,ቆላድባ,Koladiba,,,Q3957
+Q20625175,በረህና አለልቱ,Berehna Aleltu,,,Q690840
+Q20626624,አቡነ ይማኣታ ጉሕ,Abuna Yemata Guh,,Abune Yem'ata Guh,Q16970
+Q20626778,አዶላና ዋደራ,Adolana Wadera,,,Q690840
+Q20626874,ኤሩካ,Eruka International Business Share Company,,,Q6054493
+Q20629577,ደብረ ማርያም ቆርቆር,Maryam Qorqor,,,Q16970
+Q20629650,ዲላ ዩኒቨርስቲ,Dilla University,,DU|IAU-003733|University of the Greenland|ዲላ ዩኒቨርስቲ,Q2385804|Q3918
+Q20629906,ዶዶታና ሲሬ,Dodotana Sire,,,Q690840
+Q20630008,ገነተ ማርያም,Geneta Maryam church,,Genneta Maryam church|Ghenate Maryam church,Q16970|Q64732764
+Q20630059,ጋፋት,Gafat,,,Q532
+Q20630077,ጎንደር(ወረዳ),Gondar,,,Q690840
+Q20982403,አዲስ አበባ–ጅቡቲ የባቡር መስመር,Addis Ababa–Djibouti Railway,,,Q728937
+Q20982407,የባህር ዳር ስታዲየም,Bahir Dar Stadium,,,Q483110
+Q20982433,መደ ወላቡ ዩኒቨርሲቲ,Madda Walabu University,መዳ ወላቡ ዩኒቨርስቲ,IAU-011140|MWU|Madawalabu University|መደ ወላቡ ዩኒቨርሲቲ,Q3918
+Q24025384,ዘጌ,Zege,ጽጌ,Zege Peninsula|Zeghie,Q34763|Q486972
+Q24032928,ያያ ጉለሌ,Yaya Gulele,,,Q690840
+Q26756845,በመንፈስ ቅዱስ በመድኃኒታችን ካቴድራል,"Cathedral of the Holy Saviour, Adigrat",,,Q56242215
+Q27857526,የኢትዮጵያ ንግድ ባንክ ዋና መሥሪያ ቤት,Commercial Bank of Ethiopia Headquarters,,,Q41176
+Q27963036,ሠመራ ዩኒቨርሲቲን,Samara University,,IAU-014351|SU|Semera University|ሠመራ ዩኒቨርሲቲን,Q875538
+Q28126879,ቃና,Kana TV,,,Q2001305|Q209588
+Q28223071,ፋሲል ከነማ አ.ማ,Fasil Kenema S.C.,,,Q476028
+Q28223078,ዓዲ-ግራት ዩኒቨርሲቲ,Adigrat University,,AGU|AdU|IAU-024620|ዓዲ-ግራት ዩኒቨርሲቲ,Q2385804|Q3918
+Q29569926,የአምቦ ዩኒቨርሲቲ,Ambo University,,AU|IAU-000888|የአምቦ ዩኒቨርሲቲ,Q2385804|Q3918
+Q30262795,አማራ ግብርና ምርምር ኢንስቲትዩት,Amhara Agricultural Research Institute,,ARARI,Q327333
+Q30263976,ወሎ ዩኒቨርስቲ,Wollo University,,IAU-021324|WU|ወሎ ዩኒቨርስቲ,Q2385804|Q3918
+Q30266442,አዲስ አበባ ሳይንስና ቴክኖሎጂ ዩኒቨርስቲ,Addis Ababa Science and Technology University,,AASTU|IAU-024023|aastu.edu.et|አዲስ አበባ ሳይንስና ቴክኖሎጂ ዩኒቨርስቲ,Q2385804|Q3918
+Q30266446,አሶሳ ዩኒቨርሲቲ,Asossa University,,ASU|Assosa University|IAU-024621|አሶሳ ዩኒቨርሲቲ,Q2385804|Q3918
+Q30266538,ቡሌ ሆራ ዩኒቨርስቲ,Bule Hora University,ቡሆዩ,BHU|IAU-024622|bhu.edu.et|ቡሌ ሆራ ዩኒቨርስቲ,Q2385804|Q3918
+Q30266555,ወልቂጤ ዩኒቨርሲቲ,Wolkite University,,IAU-024624|WKU|ወልቂጤ ዩኒቨርሲቲ,Q2385804|Q3918
+Q30280206,ጤና ጥበቃ ሚኒስቴር (ኢትዮጵያ),Ministry of Health of Ethopia,,FMOH|MOH,Q1519799|Q327333
+Q30281131,ጥቁር አንበሳ ሆስፒታል,Tikur Anbessa Specialized Hospital,,Black Lion Hospital,Q16917|Q4287745
+Q39059757,አዲስ አበባ ብሄራዊ ስታዲየም,Addis Ababa National Stadium,,,Q483110
+Q39059875,መቀሌ 70 እንደርታ FC,Mekelle 70 Enderta FC,,Mekelle City FC,Q476028
+Q42272504,ወላይታ ሶዶ ዩኒቨርሲቲ,Wolaita Sodo University,,IAU-021322|WSU|ወላይታ ሶዶ ዩኒቨርሲቲ,Q3918
+Q44141684,በኢትዮጵያ የጃፓን ኤምባሲ,"Embassy of Japan, Addis Ababa",,"Embassy of Japan in Addis Ababa|Embassy of Japan in Ethiopia|Embassy of Japan, Ethiopia",Q3917681
+Q48733015,የኢትዮጵያ ፕሪምየር ሊግ 2017-18,2017–18 Ethiopian Premier League,,2017-18 Ethiopian Premier League,Q27020041
+Q48733716,አዲስ አድማስ,Addis Admass,,,Q11032
+Q50040083,የኢትዮጵያ ማይክሮ ፋይናንስ ተቋማት ማህበር,Association of Ethiopian Microfinance Institutions,,AEMFI,Q163740
+Q52842754,ዓ.ም የመገናኛና ኢንፎርሜሽን ቴክኖሎጂ ሚኒስቴር,Ministry of Communication and Information Technology,,,Q19983480|Q327333
+Q56305667,ኣባ ዳንኤል ቆርቆር,Daniel Korkor,አቡነ ዳንኤል ቆርቆር,,Q16970
+Q56581277,ባቱ,Batu,,,Q690840
+Q60776304,ኢሳት,ESAT,,,Q2001305
+Q62018034,የኢትዮጵያ አየር መንገድ በረራ ቁጥር 302,Ethiopian Airlines Flight 302,,ET302|ETH302|ETHIOPIAN 302,Q3002150
+Q63360776,የኢትዮጵያ አንድነት አርበኞቹ ግንባር,Ethiopian Unity Patriots Front,,EUPF|Ethiopian Patriotic United Front|Ethiopian United Patriotic Front|Ethiopian Unity Patriotic Front,Q20642011|Q7278
+Q64994867,48ኛው የኢትዮጵያ አትሌቲክስ ሻምፒዮና,2019 Ethiopian Athletics Championships,,,Q27020041
+Q66426746,ዱርቤቴ,Durbete,,,Q515
+Q75022460,የወልድያ ዩኒቨርሲቲ,Woldia University,,IAU-024454|WDU|የወልድያ ዩኒቨርሲቲ,Q3918
+Q77583268,ደብረ ታቦር ዩኒቨርስቲ,Debre Tabor University,,DTU|IAU-024623|ደብረ ታቦር ዩኒቨርስቲ,Q3918
+Q77583759,ደባርቅ ዩኒቨርሲቲ,Debark University,,,Q3918
+Q78108696,ብልጽግና ፓርቲ,Prosperity Party,,PP,Q7278
+Q85769421,የመረጃ መረብ ደህንነት አስተዳደር,Information Network Security Agency,yämäräǧa märäbə dähənənätə ʾäsətädadär,INSA,Q47913
+Q85816004,ወልቂጤ ከተማ FC,Wolkite City F.C.,,,Q476028
+Q87665038,የ2020 ኮሮናቫይረስ ወረርሽኝ በኢትዮጵያ,COVID-19 pandemic in Ethiopia,,2020 COVID pandemic in Ethiopia|2020 Ethiopia COVID-19 pandemic|Ethiopia COVID-19 pandemic,Q3241045
+Q91353166,በዴሳ,Bedessa,,Bedessa,Q515|Q690840
+Q97419927,አብርሃ ወ አጽብሐ,Abreha we Atsbeha,,Abreha and Atsbeha church,Q16970
+Q100928375,ዲምቱ,Dimtu,,Dinttuwa,Q515|Q690840
+Q104243322,ዋቸሞ ዩኒቨርሲቲ,Wachamo University,,WCU|ዋቸሞ ዩኒቨርሲቲ,Q3918
+Q104243342,የኦሮሚያ ክልል ዩኒቨርሲቲ,Oromia State University,,OSU|የኦሮሚያ ክልል ዩኒቨርሲቲ,Q3918
+Q104243349,መቱ ዩኒቨርሲቲ,Mattu University,,MaU|መቱ ዩኒቨርሲቲ,Q3918
+Q104524862,የኢትዮጵያ እርቀ ሰላም ኮሚሽን,Ethiopian Reconciliation Commission,ERC,ERC,Q17456916
+Q104834468,ሰላም ሚኒስቴር,Ministry of Peace (Ethiopia),,,Q192350
+Q104864907,ቢጣና,Bitena,,Bitana,Q3957
+Q106554922,ፋሲለደስ ስታዲየም,Fasiledes Stadium,,,Q17350442
+Q108166787,ጉኑኖ,Gununo,,,Q515|Q690840
+Q108208234,ባሌ ሀዋሳ,Bale Hawassa,በሌ|ባሌ,Bale|Bele,Q515|Q690840
+Q108239161,ጠበላ,Tabala,,Humbo Tabala|Tebela,Q515|Q690840
+Q108293179,ገሱባ,Gesuba,,Gasuba,Q515|Q690840
+Q108303756,ሻንቶ,Shanto,,,Q515|Q690840
+Q108392149,ቀርጨጬ,Kercheche,,Karchache|Qarchache,Q3957
+Q108649302,ባይራ ኮይሻ,Bayra Koysha,,,Q690840
+Q108649303,ካዎ ኮይሻ,Kawo Koysha,,,Q690840
+Q108649310,አባላ አባያ,Abala Abaya,,,Q690840
+Q108660772,ጊፋታ,Gifaataa,,,Q1445650|Q34812
+Q108660830,በቅሎ ሰኞ,Baqulo Sanyo,,Baqulo Sagno|Beklo Segno,Q3957
+Q108737216,በአማራ ብሔራዊ ክልላዊ መንግስት የሕብረተሰብ ጤና ኢንስቲትዩት,Amhara National Regional State Public Health Institute,,APHI,Q13226383
+Q108739400,ሃላሌ,Halale,,,Q3957|Q56061
+Q109284466,ሆቢቻ,Hobicha,,Hobicha Bada,Q56061|Q690840
+Q109286637,ቦምቤ,Bombe,,,Q515|Q690840
+Q109313036,ብሔራዊ መረጃና ደህንነት አገልግሎት,National Intelligence Security Service,,,Q327333|Q47913
+Q109775447,ላሾ,Lasho,,,Q3957
+Q109788993,ደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል,Southwest Ethiopia Regional State,,Southwest Ethiopia Region,Q1057504
+Q109827154,ፓራቾ,Paracho,አባላ ፓራቾ|ፋራቾ,Abala Paracho|Faracho,Q3957
+Q110165263,አያት,Ayat,,,Q2175765
+Q110165264,መሪ,Meri,,,Q2175765
+Q110165266,ሲ.ኤም.ሲ,C.M.C,,,Q2175765
+Q110165267,ቅ. ሚካኤል,St. Michael,,,Q2175765
+Q110165268,ሥራ አመራር ኢንስቲዩት,Management Institute,,,Q2175765
+Q110165270,ጉርድ ሾላ 1,Gurd Sholla 1,,,Q2175765
+Q110165272,ጉርድ ሾላ 2,Gurd Sholla 2,,,Q2175765
+Q110165273,መገናኛ,Megenagna,,,Q2175765
+Q110165274,ለም ሆቴል,Lem Hotel,,,Q2175765
+Q110165278,ሃያ ሁለት 1,Hayahulet 1,,,Q2175765
+Q110165279,ሃያ ሁለት 2,Hayahulet 2,,,Q2175765
+Q110165280,ቅዱስ ኡራኤል,St. Urael,,,Q2175765
+Q110165282,ባምቢስ,Bambis,,,Q2175765
+Q110165283,ቅዱስ እስጢፋኖስ,St. Estifanos,,,Q2175765
+Q110165284,እስታዲየም,Stadium,,,Q2175765
+Q110165286,ለገሀር,Leghar,,,Q2175765
+Q110165287,ሜክሲኮ,Mexico,,,Q2175765
+Q110165288,ተግባረዕድ,Tegbared,,,Q2175765
+Q110165291,ቅድስት ልደታ,St. Lideta,,,Q2175765
+Q110165294,ኮካኮላ,Cocacola,,,Q2175765
+Q110165295,ጦር ኃይሎች,Tor Hailoch,,,Q2175765
+Q110165297,መሿለኪያ,Meshwalekya,,,Q2175765
+Q110165298,ሪቼ,Riche,,,Q2175765
+Q110165299,ጠመንጃያዥ,Temenja Yazh,,,Q2175765
+Q110165300,ላንቻ,Lancha,,,Q2175765
+Q110165302,ንፋስ ስልክ 2,Nifas Silk 2,,,Q2175765
+Q110165303,ንፋስ ስልክ 1,Nifas Silk 1,,,Q2175765
+Q110165306,ሳሪስ,Saris,,,Q2175765
+Q110165308,አቦ ማዞሪያ,Abo Junction,,,Q2175765
+Q110165309,ቃሊቲ,Kality,,,Q2175765
+Q110165310,አውቶቡስ ተራ,Autobus Tera,,,Q2175765
+Q110165311,ሰባተኛ,Sebategna,,,Q2175765
+Q110165313,ጎጃም በረንዳ,Gojam Berenda,,,Q2175765
+Q110165314,አትክልት ተራ,Atikilt Tera,,,Q2175765
+Q110165318,አደይ አበባ,Adey Abeba,,,Q2175765
+Q110165319,ዳርማር,Darmar,,,Q2175765
+Q110165320,አብነት,Abnet,,,Q2175765
+Q110469344,ሆቢቻ ባዳ,Hobicha Bada,,Bada,Q3957
+Q111593121,የአርበኞች ቀን,Patriots Victory Day,,Arbegnoch Qen,Q1197685
+Q111726768,ደርግ የወደቀበት ቀን,Downfall of the Derg,,,Q1197685
+Q111857709,ኃይሌ ሪዞርት አርባ ምንጭ,Haile Resort Arbaminch,,,Q27686
+Q111907783,እስራኤል ኤምባሲ በኢትዮጵያ,embassy of Israel in Ethiopia,,,Q3917681
+Q113450401,ታላቁ አንዋር መስጊድ,Grand Anwar Mosque,,Al Anwar Masjid,Q105889895|Q32815
+Q113499494,የዓድዋ ድል በዓል,Adwa Victory Day,,,Q1197685
+Q118876002,የዳስ ጦርነት,Battle of Das,,,Q178561
+Q119285478,መቅደላ አምባ ዩኒቨርስቲ,Mekdela Amba University,,MAU,Q3918
+Q120750934,የአብዮታዊት ኢትዮጵያ ወጣቶች ማኅበር,Revolutionary Ethiopia Youth Association,,,Q1572070
+Q120750998,ነጋሪት ጋዜጣ,Nagārit gāzéṭā,,Negarit gazeta,Q2065227
+Q121599439,የኢትዮጵያ ውሃ ሀብት ኢንስቲትዩት,Ethiopian Institute of Water Resources,,EIWR,Q2385804
+Q122148951,ደቡብ ኢትዮጵያ ክልላዊ መንግስት,South Ethiopia Regional State,,,Q1057504
+Q122237660,ምስራቅ ጉራጌ ዞን,East Gurage Zone,,,Q219875
+Q122287423,ዋሙራ,Wamura,,,Q3957
+Q122415622,ማዕከላዊ ኢትዮጵያ ክልላዊ መንግስት,Central Ethiopia Regional State,,coc center,Q1057504
+Q122828808,ፋይዳ ዲጂታል መታወቂያ,Fayda Digital ID,ፋይዳ,Fayda,Q4252370
+Q123052831,ሌራ,Lera,,Lera,Q3957
+Q123207552,ዳግማዊ ምኒሊክ ህክምናና ጤና ሳይንስ ኮሌጅ,Menelik II Medical and Health Science College,,MIIMHSC|Menelik II College of Medicine and Health Sciences|Menelik II Health Science College,Q2385804
+Q124098434,ማርያም ጻጻሰይቲ,Mariam Papasieti church,,Maryam Papasetti,Q64732764
+Q124845620,ጂንካ ዩኒቨርሲቲ,Jinka University,,JKU,Q2385804
+Q125945428,ዲመካ,Dimeka,,,Q3957
+Q125958834,ላስካ,Laska,,,Q3957
+Q126011183,የዎላይታ ህዝብ ነጻነት ንቅናቄ,Wolaita People's Liberation Movement,,,Q7278
+Q127625265,ታርጫ,Tarcha,,,Q3957|Q690840
+Q130314544,የኢትዮጵያ ቴክኖሎጂ ባለስልጣን,Ethiopian Technology Authority,,ETA|Ethiopian Radiation Protection Authority,Q327333
+Q130603863,ብሔራዊ መታወቂያ ኢትዮጵያ,National ID Ethiopia,,NIDP ETHIOPIA,Q43229
+Q131876408,የኦሮሚያ ግብርና ምርምር ኢንስቲትዩት,Oromia Agricultural Research Institute,,OARI,Q327333
+Q133811981,ኢኒስቲትዩት ምርምር ጥዕና ትግራይ,Tigray Health Research Institute THRI,,THRI|Tigray Health Research Institute,Q327333
+Q135095503,የሆለታ ግብርና ምርምር ማዕከል,Holetta Agricultural Research Center,,HARC|Holeta Agricultural Research Center,Q13226383
+Q135115283,የኢትዮጵያ ምግብና መድኃኒት ባለስልጣን,Ethiopian Food and Nutrition Association (EFNA),,EFDA|Ethiopian Food and Drug Authority,Q2659904|Q327333
+Q135756948,ሚካኤል ምልሃይ ዞንጊ,Mikael Milhai Zengi,,,Q64732764
+Q135757971,መድሂናኣለም ዓዲ ቆሾ,Medhane Alem Addi Kesho,,,Q64732764
+Q135778100,ኣቡነ ገብረሚካኤል,Abuna Gebre Mikael Koraro,,,Q64732764
+Q135778105,ኪዳነ ምሕረት,Kidana Mehrat,,Kidane Meheret,Q64732764
+Q135778110,ዮሃንስ ማዕቑዲ,Yohannes Mequdi,,Yohannes Meaquddi,Q64732764
+Q135992262,የአርመን ህትመት በኢትዮጵያ,Armenian printing in Ethiopia,,,Q125150968
+Q136352001,አዳማ ሆስፒታል ሜዲካል ኮሌጅ,Adama Hospital Medical College,,AHMC,Q2385804
+Q137796000,የሀዌላ ቱላ አጠቃላይ ሆስፒታል,Hawela Tula General Hospital,,HTGH|Hawela Tula Primary Hospital,Q4287745
+Q138543992,አማኑኤል የአእምሮ ስፔሻላይዝድ ሆስፒታል,Amanuel Mental Specialized Hospital,,AMSH|Amanuel Mental Hospital|Saint Amanuel Mental Specialized Hospital,Q16917
+Q138573570,ክሊክ,klik,ክሊክ ኢንቨስትመንት ፒኤልሲ,KLIK INVESTMENT PLC|klik delivery,Q4830453
+Q138978060,ለሚ ኩራ,Lemi Kura,,,Q219875
+Q140627113,በትር ማርያም ገዳም,Betre Maryam monastery,,,Q20672229|Q44613

@@ -1,0 +1,70 @@
+FreeToRedistribute/AdilCreative/ADIL-Regula.otf
+FreeToRedistribute/DotBoxDesignStudio/ketefa.ttf
+FreeToRedistribute/AdilCreative/Selam Regular.otf
+FreeToRedistribute/HalwoteHareg/HH Lemd Mono-Regular.otf
+OpenSource/MetaAppz/Seat-Regular.ttf
+FreeToRedistribute/ZamranStudio/Addis-Sans.ttf
+OpenSource/MetaAppz/Tera-Regular.ttf
+FreeToRedistribute/HaaHu/ETH_B_GOFA.ttf
+FreeToRedistribute/ZamranStudio/Jegena-zamaric.ttf
+OpenSource/EducationalFonts/GeezHandwriting.ttf
+FreeToRedistribute/AnbassaDesign/Entoto.ttf
+OpenSource/EducationalFonts/GeezHandwritingBold.ttf
+FreeToRedistribute/DotBoxDesignStudio/Semayawi.ttf
+FreeToRedistribute/YonathanSeyoum/ahabeshastypewriter-regular.ttf
+FreeToRedistribute/GeezFonts/GeezDigital_V1.ttf
+FreeToRedistribute/AnbassaDesign/Adwa-Regular.ttf
+FreeToRedistribute/AnbassaDesign/AdwaSansSerif-Regular.ttf
+OpenSource/Senamirmir/EthiopicSadiss-Regular.ttf
+FreeToRedistribute/ZamranStudio/zamaric.ttf
+FreeToRedistribute/AnbassaDesign/Tayitu.ttf
+FreeToRedistribute/AnbassaDesign/Meaza.ttf
+FreeToRedistribute/RoadToEthiopia/Addis.ttf
+OpenSource/Senamirmir/EthiopicAbay-Regular.ttf
+OpenSource/Senamirmir/EthiopicAbay-Light.ttf
+FreeToRedistribute/AnbassaDesign/Neteru.ttf
+OpenSource/RaeyType/gfzemenu.ttf
+FreeToRedistribute/AnbassaDesign/Shiromeda-Regular.ttf
+OpenSource/RaeyType/WaldbaYebse-Regular.ttf
+FreeToRedistribute/AnbassaDesign/Shiromeda-Bold.ttf
+FreeToRedistribute/AnbassaDesign/Godana-Regular.ttf
+FreeToRedistribute/AnbassaDesign/ShiromedaSerif-Regular.ttf
+OpenSource/RaeyType/WaldbaHiwua-Regular.ttf
+OpenSource/MetaAppz/Chiret-Regular.ttf
+OpenSource/Noto/NotoSerifEthiopic-ExtraCondensed.ttf
+OpenSource/RaeyType/WaldbaZelan-Regular.ttf
+OpenSource/BlackFoundry/AbbaGarima-Regular.ttf
+FreeToRedistribute/RoadToEthiopia/Dire_Dawa.ttf
+OpenSource/Noto/NotoSerifEthiopic-Light.ttf
+OpenSource/RaeyType/WaldbaFantuwua-Regular.ttf
+FreeToRedistribute/TypeHabesha/Loga Light.ttf
+OpenSource/Noto/NotoSansEthiopic-ExtraCondensed.ttf
+OpenSource/RaeyType/WaldbaTint-Regular.ttf
+OpenSource/Mulat/MulatAhmed-Regular.ttf
+FreeToRedistribute/SurGraphics/SurGraphics Regular.ttf
+OpenSource/Noto/NotoSansEthiopic-Thin.ttf
+FreeToRedistribute/TypeHabesha/Loga Bold.ttf
+OpenSource/Mulat/MulatAhmed-Italic.ttf
+FreeToRedistribute/TypeHabesha/Loga Regular.ttf
+OpenSource/SIL/AbyssinicaSIL-Connected-Regular.ttf
+OpenSource/SIL/AbyssinicaSIL-Regular.ttf
+OpenSource/RaeyType/WaldbaJiret-Regular.ttf
+OpenSource/Noto/NotoSansEthiopic-Black.ttf
+OpenSource/Senamirmir/EthiopicSadiss-Light.ttf
+OpenSource/Mulat/MulatAbay-Regular.ttf
+OpenSource/Mulat/MulatAbay-Bold.ttf
+OpenSource/RaeyType/Brana-Regular.ttf
+OpenSource/RaeyType/WaldbaWookianos-Regular.ttf
+OpenSource/Senamirmir/EthiopicLessan-Regular.ttf
+FreeToRedistribute/Qedron/kiros.ttf
+OpenSource/RaeyType/WaldbaYigezuBisratGothic-Regular.ttf
+OpenSource/Senamirmir/EthiopicLeTewahedo-Regular.ttf
+OpenSource/Mulat/MulatAwash-Regular.ttf
+OpenSource/Senamirmir/EthiopicLeTewahedo-Bold.ttf
+OpenSource/RaeyType/WaldbaYigezuBisratGoffer-Regular.ttf
+FreeToRedistribute/TypeHabesha/Habesha Serif Distort.ttf
+FreeToRedistribute/Wazéma/A0TesfaUnicode_20030720.ttf
+FreeToRedistribute/Wazéma/A0AddisAbebaUnicode_20030827.ttf
+FreeToRedistribute/Wazéma/A0DestaUnicode_20030827.ttf
+OpenSource/Google/Agbalumo-Regular.ttf
+OpenSource/Google/Menbere-VariableFont_wght.ttf
